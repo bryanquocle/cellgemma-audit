@@ -1,0 +1,22 @@
+[Resveratrol_A549_5_p6] 30,042 non-null rows -> 301 pages
+    page 50/301
+    page 100/301
+    HTTP 504 at offset 13000, retry in 5s
+    HTTP 500 at offset 13000, retry in 11s
+    page 150/301
+    page 200/301
+    page 250/301
+    HTTP 503 at offset 26600, retry in 5s
+    HTTP 502 at offset 27300, retry in 5s
+    HTTP 503 at offset 28300, retry in 7s
+    page 300/301
+  wrote out/ground_truth\gt_Resveratrol_A549_5_p6.csv (30,042 rows)
+[Retinoicacid_A549_5_p6] 30,336 non-null rows -> 304 pages
+    page 50/304
+    page 100/304
+    page 150/304
+    page 200/304
+    page 250/304
+    page 300/304
+  wrote out/ground_truth\gt_Retinoicacid_A549_5_p6.csv (30,336 rows)
+DONE

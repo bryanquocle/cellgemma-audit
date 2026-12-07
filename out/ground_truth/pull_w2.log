@@ -1,0 +1,19 @@
+[Resveratrol_COLO205_5_p6] 25,990 non-null rows -> 260 pages
+    page 50/260
+    HTTP 500 at offset 7600, retry in 7s
+    page 100/260
+    page 150/260
+    HTTP 503 at offset 19300, retry in 5s
+    page 200/260
+    HTTP 503 at offset 20100, retry in 8s
+    HTTP 503 at offset 23100, retry in 8s
+    page 250/260
+  wrote out/ground_truth\gt_Resveratrol_COLO205_5_p6.csv (25,990 rows)
+[Retinoicacid_COLO205_5_p6] 26,473 non-null rows -> 265 pages
+    page 50/265
+    page 100/265
+    page 150/265
+    page 200/265
+    page 250/265
+  wrote out/ground_truth\gt_Retinoicacid_COLO205_5_p6.csv (26,473 rows)
+DONE

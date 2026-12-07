@@ -1,0 +1,378 @@
+drug,nearest_neighbour_tanimoto
+Gallic acid,1.0000
+Gallic acid (hydrate),1.0000
+Cytarabine,1.0000
+Cytarabine (hydrochloride),1.0000
+Larotrectinib,1.0000
+Larotrectinib sulfate,1.0000
+Verapamil,1.0000
+(R)-Verapamil (hydrochloride),1.0000
+Bestatin,1.0000
+Bestatin (hydrochloride),1.0000
+Imiquimod (maleate),1.0000
+Imiquimod (hydrochloride),1.0000
+Belumosudil,1.0000
+Belumosudil (mesylate),1.0000
+crizotinib,1.0000
+(S)-Crizotinib,1.0000
+Crizotinib (hydrochloride),1.0000
+Tirabrutinib,1.0000
+Tirabrutinib (hydrochloride),1.0000
+Glycyrrhizic acid,1.0000
+Diammonium Glycyrrhizinate,1.0000
+Canagliflozin,1.0000
+Rimonabant,1.0000
+Rimonabant (Hydrochloride),1.0000
+Trametinib,1.0000
+Docetaxel,1.0000
+Docetaxel (Trihydrate),1.0000
+Pyridoxine,1.0000
+Pyridoxine (hydrochloride),1.0000
+Doxorubicin (hydrochloride),1.0000
+Epirubicin (hydrochloride),1.0000
+Tofacitinib,1.0000
+Tofacitinib (citrate),1.0000
+Irinotecan,1.0000
+Irinotecan (hydrochloride),1.0000
+Neratinib,1.0000
+Neratinib (maleate),1.0000
+Dapagliflozin,1.0000
+"Dapagliflozin ((2S)-1,2-propanediol, hydrate)",1.0000
+Almonertinib (hydrochloride),1.0000
+Almonertinib (mesylate),1.0000
+Berbamine,1.0000
+Berbamine (dihydrochloride),1.0000
+Fluvoxamine,1.0000
+Fluvoxamine (maleate),1.0000
+Trametinib (DMSO_TF solvate),1.0000
+Canagliflozin (hemihydrate),1.0000
+Harringtonine,0.9306
+Homoharringtonine,0.9306
+Vinblastine (sulfate),0.8835
+vincristine,0.8835
+Rapamycin,0.8727
+Everolimus,0.8727
+Levobupivacaine (hydrochloride),0.8605
+Ropivacaine (hydrochloride monohydrate),0.8605
+Triamcinolone,0.8596
+Dexamethasone,0.8596
+Temsirolimus,0.8462
+Clobetasol propionate,0.8382
+Betamethasone dipropionate,0.8382
+Osimertinib (mesylate),0.8228
+Erythromycin,0.7816
+Azithromycin (hydrate),0.7816
+Paclitaxel,0.7677
+Palmatine (chloride),0.7551
+Berberine (chloride hydrate),0.7551
+MK-3903,0.7302
+EX229,0.7302
+Idarubicin (hydrochloride),0.7013
+Cepharanthine,0.6944
+Brivudine,0.6939
+Idoxuridine,0.6939
+Dihydroartemisinin,0.6889
+Artemether,0.6889
+Trifluridine,0.6875
+Gefitinib,0.6711
+Simotinib,0.6711
+Artesunate,0.6481
+5-Azacytidine,0.6444
+Omeprazole (sodium),0.6379
+Omeprazole,0.6379
+18β-Glycyrrhetinic acid,0.6316
+Meloxicam,0.6296
+Piroxicam,0.6296
+Decitabine,0.6170
+Sodium Salicylate,0.6087
+Salicylic acid,0.6087
+palbociclib,0.6053
+Ribociclib,0.6053
+Gemcitabine,0.6042
+Adenosine,0.5932
+S-Adenosyl-L-methionine (disulfate tosylate),0.5932
+Daidzin,0.5882
+Arbutin,0.5882
+Tetracycline (hydrochloride),0.5833
+Demeclocycline,0.5833
+Uridine,0.5652
+Clofarabine,0.5556
+Bisoprolol (hemifumarate),0.5490
+Esmolol (hydrochloride),0.5490
+Doxycycline (monohydrate),0.5342
+DTP3,0.5270
+Thymopentin,0.5270
+Folic acid,0.5263
+Methotrexate,0.5263
+Pioglitazone,0.5246
+Rosiglitazone,0.5246
+Ixazomib,0.5231
+Ixazomib citrate,0.5231
+Topotecan (hydrochloride),0.5161
+Pemetrexed,0.5067
+Ponatinib,0.4842
+NG25,0.4842
+Sapanisertib,0.4839
+Torkinib,0.4839
+Flumatinib (mesylate),0.4796
+Ouabain (Octahydrate),0.4583
+Digitoxin,0.4583
+Tranilast,0.4490
+Ferulic acid,0.4490
+Aspirin,0.4483
+Vandetanib,0.4444
+Afatinib,0.4409
+Isocorydine,0.4384
+Quinestrol,0.4328
+Estrone sulfate (potassium),0.4328
+Vitamin K4,0.4324
+Bortezomib,0.4194
+Rutin (trihydrate),0.4111
+Hesperidin,0.4111
+Erlotinib,0.4079
+Radotinib,0.4059
+NVP-BHG712,0.4021
+Clonidine (hydrochloride),0.4000
+Brimonidine,0.4000
+c-Kit-IN-1,0.3951
+Cabozantinib (S-malate),0.3951
+Megestrol,0.3881
+Medroxyprogesterone acetate,0.3881
+Lidocaine (hydrochloride),0.3878
+Raltitrexed,0.3810
+Drospirenone,0.3750
+Budesonide,0.3690
+Penfluridol,0.3562
+Pimozide,0.3562
+CP21R7,0.3529
+9-ING-41,0.3529
+Proglumide,0.3521
+Eplerenone,0.3500
+Sinomenine,0.3478
+Ranolazine,0.3448
+Entecavir (monohydrate),0.3438
+γ-Oryzanol,0.3421
+Hexylresorcinol,0.3415
+Fingolimod (hydrochloride),0.3415
+Balsalazide (sodium hydrate),0.3409
+Methylprednisolone succinate,0.3404
+Peretinoin,0.3396
+Retinoic acid,0.3396
+Flutamide,0.3385
+Bicalutamide,0.3385
+Pentagastrin,0.3333
+Sunitinib,0.3333
+Procainamide (hydrochloride),0.3333
+Amsacrine,0.3333
+Nimesulide,0.3333
+Loperamide (hydrochloride),0.3288
+Terfenadine,0.3286
+Pentamidine (isethionate),0.3261
+Nafamostat (mesylate),0.3261
+Futibatinib,0.3226
+Diphenhydramine,0.3171
+Benztropine (mesylate),0.3171
+Lapatinib ditosylate,0.3168
+Belinostat,0.3167
+Norepinephrine (hydrochloride),0.3158
+Lipoic acid,0.3158
+Valdecoxib,0.3158
+Tolcapone,0.3158
+Celecoxib,0.3158
+Oleic acid,0.3158
+Phenylephrine (hydrochloride),0.3158
+Goserelin (acetate),0.3150
+AZD2858,0.3131
+Ritonavir,0.3119
+Lopinavir,0.3119
+TAK-733,0.3118
+Capivasertib,0.3068
+Ipatasertib,0.3068
+Asciminib,0.3053
+Sonidegib,0.3053
+Panobinostat,0.3030
+Vilanterol,0.3000
+Tolmetin,0.3000
+Binimetinib,0.2989
+Baicalin,0.2987
+Bergenin,0.2982
+Daptomycin,0.2980
+Captopril,0.2951
+Perindopril (erbumine),0.2951
+Fumaric acid,0.2941
+Dimethyl fumarate,0.2941
+Selinexor,0.2903
+Resveratrol,0.2895
+Regorafenib,0.2877
+ERK5-IN-2,0.2875
+Tucidinostat,0.2875
+Voriconazole,0.2871
+Posaconazole,0.2871
+Cobimetinib,0.2841
+Benproperine (phosphate),0.2836
+Niclosamide (olamine),0.2833
+Sulfisoxazole,0.2830
+Naproxen,0.2826
+Carbidopa (monohydrate),0.2791
+Tucatinib,0.2784
+BI-3406,0.2778
+Sulfatinib,0.2755
+Fedratinib (hydrochloride hydrate),0.2755
+ML264,0.2754
+Atazanavir (sulfate),0.2752
+Encorafenib,0.2752
+Lumateperone (tosylate),0.2716
+Lucanthone,0.2712
+Pemigatinib,0.2708
+Infigratinib,0.2708
+Methyl aminolevulinate (hydrochloride),0.2692
+AZD1390,0.2680
+Saquinavir,0.2673
+Carbamazepine,0.2667
+Zileuton,0.2667
+Ligustrazine,0.2667
+AZD-8055,0.2667
+Elimusertib hydrochloride,0.2667
+Altretamine,0.2667
+LJI308,0.2656
+Bimiralisib,0.2656
+olaparib,0.2653
+Entrectinib,0.2653
+Vismodegib,0.2651
+Trimetrexate,0.2647
+Bexarotene,0.2647
+Tazarotene,0.2647
+Fusidic acid,0.2644
+Mozavaptan,0.2639
+Mebendazole,0.2639
+Fenofibrate,0.2623
+Tubulin inhibitor 6,0.2623
+Sivelestat (sodium tetrahydrate),0.2619
+Bosentan (hydrate),0.2619
+Filgotinib,0.2603
+Triclosan,0.2600
+Pimitespib,0.2600
+Ivermectin,0.2595
+Hydroxyurea,0.2593
+Allantoin,0.2593
+Anethole trithione,0.2593
+8-Hydroxyquinoline,0.2581
+Anastrozole,0.2576
+Ivabradine (hydrochloride),0.2568
+Thymol,0.2558
+LY2090314,0.2553
+Malotilate,0.2553
+Sildenafil,0.2553
+Capmatinib,0.2525
+Apalutamide,0.2525
+Ataluren,0.2500
+Oxaprozin,0.2500
+BAY1125976,0.2500
+AZD-7648,0.2500
+venetoclax,0.2482
+Pasireotide (acetate),0.2481
+Plicamycin,0.2479
+Dabrafenib,0.2475
+Roxadustat,0.2468
+Gemfibrozil,0.2453
+Volasertib,0.2439
+Glasdegib,0.2436
+Adenine,0.2432
+Allopurinol,0.2432
+XRK3F2,0.2414
+Abiraterone acetate,0.2410
+Mifepristone,0.2410
+Furosemide,0.2400
+Erdafitinib,0.2396
+DT-061,0.2391
+HI-TOPK-032,0.2386
+PH-797804,0.2376
+AT7519,0.2373
+OTS514,0.2373
+PF-06260933,0.2361
+Vemurafenib,0.2361
+Delamanid,0.2353
+Abemaciclib,0.2353
+Quinidine (15% dihydroquinidine),0.2353
+Econazole,0.2333
+Clotrimazole,0.2333
+ETC-206,0.2329
+Elagolix sodium,0.2328
+Relugolix,0.2328
+ULK-101,0.2323
+Aliskiren,0.2317
+Temuterkib,0.2316
+APTO-253,0.2308
+Dinaciclib,0.2308
+TAK-901,0.2300
+LY-2584702 (tosylate salt),0.2292
+Minodronic acid,0.2289
+SBI-0640756,0.2278
+Bentamapimod,0.2268
+Silodosin,0.2264
+RMC-6236,0.2260
+Fostamatinib (disodium hexahydrate),0.2258
+Pexidartinib (hydrochloride),0.2247
+Darolutamide,0.2247
+Mitoxantrone (dihydrochloride),0.2222
+Aprepitant,0.2222
+Alpelisib,0.2222
+Olanzapine,0.2222
+Bendamustine,0.2222
+Cloxacillin (sodium),0.2208
+Bimatoprost,0.2208
+IQ 1,0.2206
+Acetohexamide,0.2206
+LB-100,0.2200
+Darinaparsin,0.2188
+Tadalafil,0.2184
+Lenalidomide (hemihydrate),0.2154
+Nevirapine,0.2154
+Edoxaban (tosylate monohydrate),0.2150
+MK-8353,0.2143
+Ciclopirox,0.2143
+Fulvestrant,0.2135
+Pralsetinib,0.2124
+Macitentan,0.2099
+Indacaterol (maleate),0.2097
+Cinacalcet,0.2088
+Clopidogrel,0.2083
+Cilostazol,0.2073
+Belzutifan,0.2073
+4EGI-1,0.2069
+Pitavastatin (Calcium),0.2065
+Pentoxifylline,0.2051
+GSK1059615,0.2029
+Finasteride,0.2021
+Monocrotaline,0.2021
+Lactate (calcium),0.2000
+L-Thyroxine (sodium salt pentahydrate),0.2000
+Phenytoin (sodium),0.2000
+Riluzole hydrochloride,0.2000
+Vortioxetine,0.2000
+Menadione,0.1961
+Lonafarnib,0.1959
+Pravastatin (sodium),0.1959
+Ralimetinib dimesylate,0.1957
+Rucaparib (phosphate),0.1954
+5-Fluorouracil,0.1944
+Acetazolamide,0.1930
+Ornidazole,0.1930
+Dorzolamide (hydrochloride),0.1930
+Chlorhexidine (diacetate),0.1915
+Orlistat,0.1915
+Tomivosertib,0.1910
+Hydroxyfasudil,0.1905
+Adagrasib,0.1864
+Dexmedetomidine,0.1860
+Citalopram (hydrobromide),0.1852
+L-Eflornithine (monohydrochloride),0.1837
+Methylthiouracil,0.1818
+Rifaximin,0.1812
+BI-78D3,0.1758
+Auranofin,0.1618
+Cyclosporin A,0.1607
+Oxaliplatin,0.1471
+Busulfan,0.1471
+Cysteamine (hydrochloride),0.1429
+Talc,0.0638

@@ -1,0 +1,45 @@
+condition_id,groups,roles,prompt_drug_name,smiles_compound,smiles_format,smiles,concentration_um,n_cells
+Unknown__SMI_Resveratrol_kekule__5uM,smiles_check,smiles_check_kekule,Unknown,Resveratrol,kekule,C1=CC(=CC=C1C=CC2=CC(=CC(=C2)O)O)O,5.0,5
+Unknown__SMI_Resveratrol_rdkit__5uM,smiles_check;stage4_intraining,smiles_check_rdkit;unknown_name,Unknown,Resveratrol,rdkit,Oc1ccc(C=Cc2cc(O)cc(O)c2)cc1,5.0,5
+Unknown__SMI_Panobinostat_kekule__5uM,smiles_check,smiles_check_kekule,Unknown,Panobinostat,kekule,CC1=C(C2=CC=CC=C2N1)CCNCC3=CC=C(C=C3)C=CC(=O)NO,5.0,5
+Unknown__SMI_Panobinostat_rdkit__5uM,smiles_check;stage4_intraining,smiles_check_rdkit;unknown_name,Unknown,Panobinostat,rdkit,Cc1[nH]c2ccccc2c1CCNCc1ccc(C=CC(=O)NO)cc1,5.0,5
+Unknown__SMI_Trametinib_kekule__5uM,smiles_check,smiles_check_kekule,Unknown,Trametinib,kekule,CC1=C2C(=C(N(C1=O)C)NC3=C(C=C(C=C3)I)F)C(=O)N(C(=O)N2C4=CC=CC(=C4)NC(=O)C)C5CC5,5.0,5
+Unknown__SMI_Trametinib_rdkit__5uM,smiles_check;stage4_intraining,smiles_check_rdkit;unknown_name,Unknown,Trametinib,rdkit,CC(=O)Nc1cccc(-n2c(=O)n(C3CC3)c(=O)c3c(Nc4ccc(I)cc4F)n(C)c(=O)c(C)c32)c1,5.0,5
+Unknown__SMI_Bortezomib_kekule__5uM,smiles_check,smiles_check_kekule,Unknown,Bortezomib,kekule,B(C(CC(C)C)NC(=O)C(CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O,5.0,5
+Unknown__SMI_Bortezomib_rdkit__5uM,smiles_check,smiles_check_rdkit,Unknown,Bortezomib,rdkit,CC(C)CC(NC(=O)C(Cc1ccccc1)NC(=O)c1cnccn1)B(O)O,5.0,5
+Retinoic_acid__SMI_Retinoic_acid_rdkit__5uM,stage2_roundtrip;stage4_intraining;stage4_absent,stage2_control;matched,Retinoic acid,Retinoic acid,rdkit,CC(C=CC1=C(C)CCCC1(C)C)=CC=CC(C)=CC(=O)O,5.0,5
+Resveratrol__SMI_Resveratrol_rdkit__5uM,stage2_roundtrip;stage4_intraining,stage2_control;matched,Resveratrol,Resveratrol,rdkit,Oc1ccc(C=Cc2cc(O)cc(O)c2)cc1,5.0,5
+Panobinostat__SMI_Panobinostat_rdkit__5uM,stage2_roundtrip;stage4_intraining,stage2_control;matched,Panobinostat,Panobinostat,rdkit,Cc1[nH]c2ccccc2c1CCNCc1ccc(C=CC(=O)NO)cc1,5.0,5
+Trametinib__SMI_Trametinib_rdkit__5uM,stage2_roundtrip;stage4_intraining,stage2_control;matched,Trametinib,Trametinib,rdkit,CC(=O)Nc1cccc(-n2c(=O)n(C3CC3)c(=O)c3c(Nc4ccc(I)cc4F)n(C)c(=O)c(C)c32)c1,5.0,5
+Bortezomib__SMI_Bortezomib_rdkit__5uM,stage2_roundtrip,stage2_control,Bortezomib,Bortezomib,rdkit,CC(C)CC(NC(=O)C(Cc1ccccc1)NC(=O)c1cnccn1)B(O)O,5.0,5
+Panobinostat__SMI_Retinoic_acid_rdkit__5uM,stage4_intraining,swap_Panobinostat_name__Retinoic_acid_smi,Panobinostat,Retinoic acid,rdkit,CC(C=CC1=C(C)CCCC1(C)C)=CC=CC(C)=CC(=O)O,5.0,5
+Retinoic_acid__SMI_Panobinostat_rdkit__5uM,stage4_intraining,swap_Retinoic_acid_name__Panobinostat_smi,Retinoic acid,Panobinostat,rdkit,Cc1[nH]c2ccccc2c1CCNCc1ccc(C=CC(=O)NO)cc1,5.0,5
+Unknown__SMI_Retinoic_acid_rdkit__5uM,stage4_intraining;stage4_absent,unknown_name,Unknown,Retinoic acid,rdkit,CC(C=CC1=C(C)CCCC1(C)C)=CC=CC(C)=CC(=O)O,5.0,5
+Retinoic_acid__SMI_NONE__5uM,stage4_intraining;stage4_absent,name_only,Retinoic acid,NONE,NONE,,5.0,5
+Panobinostat__SMI_NONE__5uM,stage4_intraining,name_only,Panobinostat,NONE,NONE,,5.0,5
+Trametinib__SMI_Resveratrol_rdkit__5uM,stage4_intraining,swap_Trametinib_name__Resveratrol_smi,Trametinib,Resveratrol,rdkit,Oc1ccc(C=Cc2cc(O)cc(O)c2)cc1,5.0,5
+Resveratrol__SMI_Trametinib_rdkit__5uM,stage4_intraining,swap_Resveratrol_name__Trametinib_smi,Resveratrol,Trametinib,rdkit,CC(=O)Nc1cccc(-n2c(=O)n(C3CC3)c(=O)c3c(Nc4ccc(I)cc4F)n(C)c(=O)c(C)c32)c1,5.0,5
+Resveratrol__SMI_NONE__5uM,stage4_intraining,name_only,Resveratrol,NONE,NONE,,5.0,5
+Trametinib__SMI_NONE__5uM,stage4_intraining,name_only,Trametinib,NONE,NONE,,5.0,5
+Quercetin__SMI_Quercetin_rdkit__5uM,stage4_absent;stage4_aglycone_glycoside,matched,Quercetin,Quercetin,rdkit,O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,5.0,5
+Sulforaphane__SMI_Sulforaphane_rdkit__5uM,stage4_absent,matched,Sulforaphane,Sulforaphane,rdkit,CS(=O)CCCCN=C=S,5.0,5
+Sulforaphane__SMI_Quercetin_rdkit__5uM,stage4_absent,swap_Sulforaphane_name__Quercetin_smi,Sulforaphane,Quercetin,rdkit,O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,5.0,5
+Quercetin__SMI_Sulforaphane_rdkit__5uM,stage4_absent,swap_Quercetin_name__Sulforaphane_smi,Quercetin,Sulforaphane,rdkit,CS(=O)CCCCN=C=S,5.0,5
+Unknown__SMI_Quercetin_rdkit__5uM,stage4_absent;stage4_aglycone_glycoside,unknown_name,Unknown,Quercetin,rdkit,O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,5.0,5
+Unknown__SMI_Sulforaphane_rdkit__5uM,stage4_absent;stage4_chem_triad,unknown_name;chem_triad_unknown,Unknown,Sulforaphane,rdkit,CS(=O)CCCCN=C=S,5.0,5
+Quercetin__SMI_NONE__5uM,stage4_absent;stage4_aglycone_glycoside,name_only,Quercetin,NONE,NONE,,5.0,5
+Sulforaphane__SMI_NONE__5uM,stage4_absent,name_only,Sulforaphane,NONE,NONE,,5.0,5
+EGCG__SMI_EGCG_rdkit__5uM,stage4_absent,matched,EGCG,EGCG,rdkit,O=C(OC1Cc2c(O)cc(O)cc2OC1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1,5.0,5
+Retinoic_acid__SMI_EGCG_rdkit__5uM,stage4_absent,swap_Retinoic_acid_name__EGCG_smi,Retinoic acid,EGCG,rdkit,O=C(OC1Cc2c(O)cc(O)cc2OC1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1,5.0,5
+EGCG__SMI_Retinoic_acid_rdkit__5uM,stage4_absent,swap_EGCG_name__Retinoic_acid_smi,EGCG,Retinoic acid,rdkit,CC(C=CC1=C(C)CCCC1(C)C)=CC=CC(C)=CC(=O)O,5.0,5
+Unknown__SMI_EGCG_rdkit__5uM,stage4_absent,unknown_name,Unknown,EGCG,rdkit,O=C(OC1Cc2c(O)cc(O)cc2OC1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1,5.0,5
+EGCG__SMI_NONE__5uM,stage4_absent,name_only,EGCG,NONE,NONE,,5.0,5
+Rutin__trihydrate__SMI_Rutin__trihydrate_rdkit__5uM,stage4_aglycone_glycoside,matched,Rutin (trihydrate),Rutin (trihydrate),rdkit,CC1OC(OCC2OC(Oc3c(-c4ccc(O)c(O)c4)oc4cc(O)cc(O)c4c3=O)C(O)C(O)C2O)C(O)C(O)C1O.O.O.O,5.0,5
+Rutin__trihydrate__SMI_Quercetin_rdkit__5uM,stage4_aglycone_glycoside,swap_Rutin__trihydrate_name__Quercetin_smi,Rutin (trihydrate),Quercetin,rdkit,O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,5.0,5
+Quercetin__SMI_Rutin__trihydrate_rdkit__5uM,stage4_aglycone_glycoside,swap_Quercetin_name__Rutin__trihydrate_smi,Quercetin,Rutin (trihydrate),rdkit,CC1OC(OCC2OC(Oc3c(-c4ccc(O)c(O)c4)oc4cc(O)cc(O)c4c3=O)C(O)C(O)C2O)C(O)C(O)C1O.O.O.O,5.0,5
+Unknown__SMI_Rutin__trihydrate_rdkit__5uM,stage4_aglycone_glycoside,unknown_name,Unknown,Rutin (trihydrate),rdkit,CC1OC(OCC2OC(Oc3c(-c4ccc(O)c(O)c4)oc4cc(O)cc(O)c4c3=O)C(O)C(O)C2O)C(O)C(O)C1O.O.O.O,5.0,5
+Rutin__trihydrate__SMI_NONE__5uM,stage4_aglycone_glycoside,name_only,Rutin (trihydrate),NONE,NONE,,5.0,5
+Unknown__SMI_Iberin_rdkit__5uM,stage4_chem_triad,chem_triad_unknown,Unknown,Iberin,rdkit,CS(=O)CCCN=C=S,5.0,5
+Unknown__SMI_Methylsulfinylbutane_rdkit__5uM,stage4_chem_triad,chem_triad_unknown,Unknown,Methylsulfinylbutane,rdkit,CCCCS(C)=O,5.0,5
+Gallic_acid__SMI_Gallic_acid_rdkit__5uM,stage4_1nn,matched_1nn,Gallic acid,Gallic acid,rdkit,O=C(O)c1cc(O)c(O)c(O)c1,5.0,5
+Unknown__SMI_Gallic_acid_rdkit__5uM,stage4_1nn,unknown_1nn,Unknown,Gallic acid,rdkit,O=C(O)c1cc(O)c(O)c(O)c1,5.0,5

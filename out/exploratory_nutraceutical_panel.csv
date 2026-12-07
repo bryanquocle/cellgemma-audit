@@ -1,0 +1,71 @@
+compound,class,tahoe_status,matched_tahoe_entry,max_tanimoto,pctile_vs_tahoe_nn,nearest_tahoe,mol_wt,logp,rdkit_canonical_smiles,notes
+Quercetin,Flavonols,absent,,0.4615,69.2,Rutin (trihydrate),302.24,1.99,O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,Core study aglycone (absent; nearest Rutin)
+Kaempferol,Flavonols,absent,,0.3676,62.1,Rutin (trihydrate),286.24,2.28,O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)cc(O)c12,Dietary flavonol aglycone
+Fisetin,Flavonols,absent,,0.3380,57.3,Rutin (trihydrate),286.24,2.28,O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)ccc12,Senolytic dietary flavonol
+Myricetin,Flavonols,absent,,0.3529,61.5,Rutin (trihydrate),318.24,1.69,O=c1c(O)c(-c2cc(O)c(O)c(O)c2)oc2cc(O)cc(O)c12,Tri-hydroxy B-ring flavonol
+Apigenin,Flavones,absent,,0.3500,60.5,Baicalin,270.24,2.58,O=c1cc(-c2ccc(O)cc2)oc2cc(O)cc(O)c12,Parsley/chamomile flavone aglycone
+Luteolin,Flavones,absent,,0.3623,62.1,Rutin (trihydrate),286.24,2.28,O=c1cc(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,Dietary flavone aglycone
+Baicalein,Flavones,absent,,0.5185,71.1,Baicalin,270.24,2.58,O=c1cc(-c2ccccc2)oc2cc(O)c(O)c(O)c12,Aglycone of Tahoe-seen Baicalin
+Chrysin,Flavones,absent,,0.4386,67.4,Baicalin,254.24,2.87,O=c1cc(-c2ccccc2)oc2cc(O)cc(O)c12,Honey/propolis flavone
+Naringenin,Flavanones,absent,,0.3889,63.7,Hesperidin,272.26,2.51,O=C1CC(c2ccc(O)cc2)Oc2cc(O)cc(O)c21,Citrus flavanone aglycone
+Hesperetin,Flavanones,absent,,0.5652,74.5,Hesperidin,302.28,2.52,COc1ccc(C2CC(=O)c3c(O)cc(O)cc3O2)cc1O,Aglycone of Tahoe-seen Hesperidin
+Cyanidin,Anthocyanidins,absent,,0.2326,20.4,Norepinephrine (hydrochloride),287.25,2.91,Oc1cc(O)c2cc(O)c(-c3ccc(O)c(O)c3)[o+]c2c1,Berry anthocyanidin aglycone
+Delphinidin,Anthocyanidins,absent,,0.2500,28.4,Gallic acid,303.25,2.61,Oc1cc(O)c2cc(O)c(-c3cc(O)c(O)c(O)c3)[o+]c2c1,Tri-hydroxy B-ring anthocyanidin
+Pelargonidin,Anthocyanidins,absent,,0.2703,40.1,Resveratrol,271.25,3.20,Oc1ccc(-c2[o+]c3cc(O)cc(O)c3cc2O)cc1,Strawberry anthocyanidin
+Malvidin,Anthocyanidins,absent,,0.2308,19.1,Ferulic acid,331.30,3.22,COc1cc(-c2[o+]c3cc(O)cc(O)c3cc2O)cc(OC)c1O,Grape/blueberry dimethoxy anthocyanidin
+EGCG,Flavan-3-ols,absent,,0.2826,43.5,Gallic acid,458.38,2.23,O=C(OC1Cc2c(O)cc(O)cc2OC1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1,Core study green tea catechin gallate
+Epicatechin,Flavan-3-ols,absent,,0.2317,20.2,Hesperidin,290.27,1.55,Oc1cc(O)c2c(c1)OC(c1ccc(O)c(O)c1)C(O)C2,Cocoa/tea monomeric flavanol
+Genistein,Isoflavones & Gut Metabolites,absent,,0.3898,63.7,Daidzin,270.24,2.58,O=c1c(-c2ccc(O)cc2)coc2cc(O)cc(O)c12,Soy isoflavone aglycone
+Daidzein,Isoflavones & Gut Metabolites,absent,,0.5385,73.5,Daidzin,254.24,2.87,O=c1c(-c2ccc(O)cc2)coc2cc(O)ccc12,Aglycone of Tahoe-seen Daidzin
+Equol,Isoflavones & Gut Metabolites,absent,,0.2143,11.9,Resveratrol,256.30,3.21,Oc1ccc(C2CCc3ccc(O)cc3OC2)cc1,Gut microbial metabolite of daidzein
+Ellagic acid,Isoflavones & Gut Metabolites,absent,,0.2903,46.4,Gallic acid,302.19,1.31,O=c1oc2c(O)c(O)cc3c(=O)oc4c(O)c(O)cc1c4c23,Ellagitannin aglycone precursor
+Urolithin A,Isoflavones & Gut Metabolites,absent,,0.2295,18.8,Daidzin,228.20,2.36,O=c1oc2cc(O)ccc2c2ccc(O)cc12,Gut microbial metabolite of ellagitannins
+Urolithin B,Isoflavones & Gut Metabolites,absent,,0.2391,24.4,Vitamin K4,212.20,2.65,O=c1oc2ccccc2c2ccc(O)cc12,Monohydroxy urolithin gut metabolite
+Enterodiol,Isoflavones & Gut Metabolites,absent,,0.3421,59.7,Phenylephrine (hydrochloride),302.37,2.10,OCC(Cc1cccc(O)c1)C(CO)Cc1cccc(O)c1,Gut microbial lignan metabolite
+Enterolactone,Isoflavones & Gut Metabolites,absent,,0.2500,28.4,Phenylephrine (hydrochloride),298.34,2.67,O=C1OCC(Cc2cccc(O)c2)C1Cc1cccc(O)c1,Mammalian lignan lactone metabolite
+Hydroxytyrosol,Isoflavones & Gut Metabolites,absent,,0.3684,62.1,Carbidopa (monohydrate),154.16,0.63,OCCc1ccc(O)c(O)c1,Olive oil phenylethanoid
+Resveratrol,Stilbenoids,in_tahoe_exact,Resveratrol,1.0000,87.5,Resveratrol,228.25,2.97,Oc1ccc(C=Cc2cc(O)cc(O)c2)cc1,Core study seen control
+Pterostilbene,Stilbenoids,absent,,0.6296,78.2,Resveratrol,256.30,3.58,COc1cc(C=Cc2ccc(O)cc2)cc(OC)c1,Dimethoxylated resveratrol analogue
+Curcumin,Curcuminoids & Phenolic Acids,absent,,0.7429,82.5,Ferulic acid,368.39,3.37,COc1cc(C=CC(=O)CC(=O)C=Cc2ccc(O)c(OC)c2)ccc1O,Turmeric diarylheptanoid
+Piperine,Curcuminoids & Phenolic Acids,absent,,0.2321,20.2,Ferulic acid,285.34,3.00,O=C(C=CC=Cc1ccc2c(c1)OCO2)N1CCCCC1,Black pepper alkaloid bioavailability enhancer
+Caffeic acid,Curcuminoids & Phenolic Acids,absent,,0.6364,78.5,Ferulic acid,180.16,1.20,O=C(O)C=Cc1ccc(O)c(O)c1,Hydroxycinnamic acid
+Chlorogenic acid,Curcuminoids & Phenolic Acids,absent,,0.3393,57.8,Ferulic acid,354.31,-0.65,O=C(C=Cc1ccc(O)c(O)c1)OC1CC(O)(C(=O)O)CC(O)C1O,Coffee caffeoylquinic ester
+Rosmarinic acid,Curcuminoids & Phenolic Acids,absent,,0.3800,62.6,Ferulic acid,360.32,1.76,O=C(C=Cc1ccc(O)c(O)c1)OC(Cc1ccc(O)c(O)c1)C(=O)O,Lamiaceae polyphenol ester
+Alliin,Allium Cysteine Sulfoxides,absent,,0.2069,9.5,Fumaric acid,177.22,-0.67,C=CCS(=O)CC(N)C(=O)O,S-allyl-L-cysteine sulfoxide (allicin precursor)
+Isoalliin,Allium Cysteine Sulfoxides,absent,,0.2453,26.8,Darinaparsin,177.22,-0.32,CC=CS(=O)CC(N)C(=O)O,S-(1-propenyl)-L-cysteine sulfoxide (onion)
+Methiin,Allium Cysteine Sulfoxides,absent,,0.2449,26.8,Darinaparsin,151.19,-1.22,CS(=O)CC(N)C(=O)O,S-methyl-L-cysteine sulfoxide
+Propiin,Allium Cysteine Sulfoxides,absent,,0.2333,21.8,Lactate (calcium),179.24,-0.44,CCCS(=O)CC(N)C(=O)O,S-propyl-L-cysteine sulfoxide
+S-Allylcysteine,Allium Cysteine Sulfoxides,absent,,0.2549,30.0,Darinaparsin,161.23,0.32,C=CCSCC(N)C(=O)O,Aged garlic non-sulfoxide precursor (SAC)
+Allicin,Allium Thiosulfinates,absent,,0.0820,0.3,Omeprazole (sodium),162.28,1.76,C=CCSS(=O)CC=C,Diallyl thiosulfinate (reactive garlic electrophile)
+Dimethyl thiosulfinate,Allium Thiosulfinates,absent,,0.1250,0.3,Ligustrazine,110.20,0.64,CSS(C)=O,MMTS (S-methyl methanethiosulfinate)
+Dipropyl thiosulfinate,Allium Thiosulfinates,absent,,0.1096,0.3,Fulvestrant,166.31,2.20,CCCSS(=O)CCC,PTS (saturated propyl thiosulfinate)
+Allyl methyl thiosulfinate,Allium Thiosulfinates,absent,,0.1017,0.3,Omeprazole (sodium),136.24,1.20,C=CCSS(C)=O,AMTS (S-allyl methanethiosulfinate)
+Methyl allyl thiosulfinate,Allium Thiosulfinates,absent,,0.1017,0.3,Omeprazole (sodium),136.24,1.20,C=CCS(=O)SC,S-methyl 2-propene-1-sulfinothioate isomer
+Propyl allyl thiosulfinate,Allium Thiosulfinates,absent,,0.1250,0.3,Oleic acid,164.29,1.98,C=CCSS(=O)CCC,S-allyl propanethiosulfinate
+1-Propenyl allyl thiosulfinate,Allium Thiosulfinates,absent,,0.0952,0.3,Omeprazole (sodium),162.28,2.10,C=CCSS(=O)C=CC,Onion/garlic mixed 1-propenyl thiosulfinate
+Diallyl sulfide,Allium Downstream Sulfides,absent,,0.0656,0.3,Quinidine (15% dihydroquinidine),114.21,2.09,C=CCSCC=C,"DAS (monosulfide thioether, no S-S / S=O)"
+Diallyl disulfide,Allium Downstream Sulfides,absent,,0.0714,0.3,Anastrozole,146.28,2.74,C=CCSSCC=C,"DADS (disulfide, no S=O)"
+Diallyl trisulfide,Allium Downstream Sulfides,absent,,0.0682,0.3,Anastrozole,178.35,3.39,C=CCSSSCC=C,DATS (polysulfide electrophile)
+Ajoene,Allium Downstream Sulfides,absent,,0.0735,0.3,Omeprazole (sodium),234.41,3.00,C=CCSSC=CCS(=O)CC=C,Allicin rearrangement vinyl disulfide sulfoxide
+S-Allylmercaptocysteine,Allium Downstream Sulfides,absent,,0.2549,30.0,Darinaparsin,193.29,0.97,C=CCSSCC(N)C(=O)O,SAMC (aged garlic mixed disulfide)
+Sulforaphane,Cruciferous ITCs & Indoles,absent,,0.1458,0.5,Chlorhexidine (diacetate),177.29,1.25,CS(=O)CCCCN=C=S,Core study extreme OOD electrophile
+Iberin,Cruciferous ITCs & Indoles,absent,,0.1250,0.3,Chlorhexidine (diacetate),163.27,0.86,CS(=O)CCCN=C=S,Broccoli/cabbage C3 sulfinyl isothiocyanate
+Erucin,Cruciferous ITCs & Indoles,absent,,0.1522,1.1,Chlorhexidine (diacetate),161.30,2.23,CSCCCCN=C=S,Arugula thioether isothiocyanate
+PEITC,Cruciferous ITCs & Indoles,absent,,0.2034,9.0,DTP3,163.25,2.33,S=C=NCCc1ccccc1,Phenethyl isothiocyanate (watercress)
+AITC,Cruciferous ITCs & Indoles,absent,,0.0667,0.3,Chlorhexidine (diacetate),99.16,1.28,C=CCN=C=S,Allyl isothiocyanate (mustard/wasabi)
+Benzyl isothiocyanate,Cruciferous ITCs & Indoles,absent,,0.1875,3.4,Salicylic acid,149.22,2.29,S=C=NCc1ccccc1,BITC (papaya/garden cress)
+Indole-3-carbinol,Cruciferous ITCs & Indoles,absent,,0.2436,26.3,Pentagastrin,147.18,1.66,OCc1c[nH]c2ccccc12,I3C (glucobrassicin hydrolysis product)
+"3,3'-Diindolylmethane",Cruciferous ITCs & Indoles,absent,,0.2308,19.1,Pentagastrin,246.31,4.24,c1ccc2c(Cc3c[nH]c4ccccc34)c[nH]c2c1,DIM (acid condensation product of I3C)
+Berberine,"Alkaloids, Terpenoids & Specialty",in_tahoe_salt_or_parent,Berberine (chloride hydrate),1.0000,87.5,Berberine (chloride hydrate),336.37,3.10,COc1ccc2cc3[n+](cc2c1OC)CCc1cc2c(cc1-3)OCO2,Isoquinoline alkaloid (Tahoe has chloride hydrate)
+Withaferin A,"Alkaloids, Terpenoids & Specialty",absent,,0.2283,18.3,Finasteride,470.61,3.35,CC1=C(CO)C(=O)OC(C(C)C2CCC3C4CC5OC56C(O)C(=O)C=CC6(C)C4CCC23C)C1,Ashwagandha withanolide lactone
+Ursolic acid,"Alkaloids, Terpenoids & Specialty",absent,,0.4306,66.3,18β-Glycyrrhetinic acid,456.71,7.09,CC1CCC2(C(=O)O)CCC3(C)C(=CCC4C5(C)CCC(O)C(C)(C)C5CCC43C)C2C1C,Pentacyclic triterpenoid
+Carnosic acid,"Alkaloids, Terpenoids & Specialty",absent,,0.2222,16.4,Estrone sulfate (potassium),332.44,4.32,CC(C)c1cc2c(c(O)c1O)C1(C(=O)O)CCCC(C)(C)C1CC2,Rosemary abietane diterpene
+Ergothioneine,"Alkaloids, Terpenoids & Specialty",absent,,0.2162,13.3,Lactate (calcium),229.30,-0.56,C[N+](C)(C)C(Cc1c[nH]c(=S)[nH]1)C(=O)[O-],Mushroom thiol-histidine betaine
+Capsaicin,"Alkaloids, Terpenoids & Specialty",absent,,0.3393,57.8,Ferulic acid,305.42,3.79,COc1cc(CNC(=O)CCCCC=CC(C)C)ccc1O,Chili vanilloid amide
+6-Gingerol,"Alkaloids, Terpenoids & Specialty",absent,,0.3273,55.4,Ferulic acid,294.39,3.23,CCCCCC(O)CC(=O)CCc1ccc(O)c(OC)c1,Ginger phenolic ketone
+Astaxanthin,"Alkaloids, Terpenoids & Specialty",absent,,0.4340,67.1,Retinoic acid,596.85,8.91,CC(C=CC=C(C)C=CC1=C(C)C(=O)C(O)CC1(C)C)=CC=CC=C(C)C=CC=C(C)C=CC1=C(C)C(=O)C(O)CC1(C)C,Marine xanthophyll carotenoid
+Lutein,"Alkaloids, Terpenoids & Specialty",absent,,0.3692,62.3,Retinoic acid,568.89,10.40,CC(C=CC=C(C)C=CC1=C(C)CC(O)CC1(C)C)=CC=CC=C(C)C=CC=C(C)C=CC1C(C)=CC(O)CC1(C)C,Retinal macular xanthophyll
+Zeaxanthin,"Alkaloids, Terpenoids & Specialty",absent,,0.4800,69.5,Retinoic acid,568.89,10.55,CC(C=CC=C(C)C=CC1=C(C)CC(O)CC1(C)C)=CC=CC=C(C)C=CC=C(C)C=CC1=C(C)CC(O)CC1(C)C,Symmetrical macular xanthophyll
+Lycopene,"Alkaloids, Terpenoids & Specialty",absent,,0.6286,77.7,Peretinoin,536.89,12.94,CC(C)=CCCC(C)=CC=CC(C)=CC=CC(C)=CC=CC=C(C)C=CC=C(C)C=CC=C(C)CCC=C(C)C,Acyclic tomato carotenoid
+Beta-Carotene,"Alkaloids, Terpenoids & Specialty",absent,,0.8000,83.8,Retinoic acid,536.89,12.61,CC(C=CC=C(C)C=CC1=C(C)CCCC1(C)C)=CC=CC=C(C)C=CC=C(C)C=CC1=C(C)CCCC1(C)C,Provitamin A carotenoid
+Retinoic acid,"Alkaloids, Terpenoids & Specialty",in_tahoe_exact,Retinoic acid,1.0000,87.5,Retinoic acid,300.44,5.60,CC(C=CC1=C(C)CCCC1(C)C)=CC=CC(C)=CC(=O)O,Core study seen control (vitamin A metabolite)

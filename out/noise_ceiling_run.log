@@ -1,0 +1,202 @@
+Loaded CellGemma mean_delta_global.json (19,720 Tahoe genes)
+
+=== decoder_19720_baseMean>=10 ===
+test             cell     comparison                    n  pearson spearman
+A_replicate      A549     Resveratrol p6 vs p14      9179    0.347    0.328
+A_replicate      A549     RA p6 vs p14              10320    0.423    0.386
+B_plate          A549     Resv vs RA on plate 6     11381    0.520    0.483
+B_plate          A549     Resv vs RA on plate 14     9168    0.364    0.354
+B_cross          A549     Resv p6 vs RA p14         10306    0.362    0.344
+B_cross          A549     Resv p14 vs RA p6          9180    0.321    0.308
+C_drug_specific  A549     (Resv-RA) p6 vs p14        9167    0.077    0.072
+A_replicate      COLO205  Resveratrol p6 vs p14      6759    0.332    0.317
+A_replicate      COLO205  RA p6 vs p14               8087    0.363    0.328
+B_plate          COLO205  Resv vs RA on plate 6      9289    0.424    0.386
+B_plate          COLO205  Resv vs RA on plate 14     6747    0.375    0.357
+B_cross          COLO205  Resv p6 vs RA p14          8072    0.334    0.314
+B_cross          COLO205  Resv p14 vs RA p6          6760    0.258    0.248
+C_drug_specific  COLO205  (Resv-RA) p6 vs p14        6740    0.090    0.065
+  [ALL (A549+COLO205)]
+    mean A (replicate r)       = 0.366   -> ceiling_1p=0.605, ceiling_2p=0.732
+    mean B_same (same-plate)   = 0.421
+    mean B_cross (cross-plate) = 0.319   -> plate artifact (B_same - B_cross) = +0.102
+    A - B_cross (drug signal)  = +0.048
+    mean C (Resv-RA p6 vs p14) = 0.084
+    Am2 rules: B>=A: YES | A<=0.40: YES | C<=0.10: YES
+    Am3 stop:  ceiling_1p<=0.40 (A<=0.16): no | ceiling_2p<=0.40 (A<=0.09): no
+  [A549 ONLY (CellGemma bundled)]
+    mean A (replicate r)       = 0.385   -> ceiling_1p=0.620, ceiling_2p=0.746
+    mean B_same (same-plate)   = 0.442
+    mean B_cross (cross-plate) = 0.342   -> plate artifact (B_same - B_cross) = +0.101
+    A - B_cross (drug signal)  = +0.043
+    mean C (Resv-RA p6 vs p14) = 0.077
+    Am2 rules: B>=A: YES | A<=0.40: YES | C<=0.10: YES
+    Am3 stop:  ceiling_1p<=0.40 (A<=0.16): no | ceiling_2p<=0.40 (A<=0.09): no
+
+=== decoder_19720_all_nonnull ===
+test             cell     comparison                    n  pearson spearman
+A_replicate      A549     Resveratrol p6 vs p14     15600    0.102    0.163
+A_replicate      A549     RA p6 vs p14              15880    0.108    0.214
+B_plate          A549     Resv vs RA on plate 6     16457    0.321    0.348
+B_plate          A549     Resv vs RA on plate 14    15555    0.285    0.273
+B_cross          A549     Resv p6 vs RA p14         15838    0.106    0.189
+B_cross          A549     Resv p14 vs RA p6         15626    0.115    0.170
+C_drug_specific  A549     (Resv-RA) p6 vs p14       15298   -0.005    0.023
+A_replicate      COLO205  Resveratrol p6 vs p14     14577    0.102    0.144
+A_replicate      COLO205  RA p6 vs p14              14927    0.054    0.138
+B_plate          COLO205  Resv vs RA on plate 6     15395    0.305    0.295
+B_plate          COLO205  Resv vs RA on plate 14    14628    0.278    0.264
+B_cross          COLO205  Resv p6 vs RA p14         14884    0.073    0.141
+B_cross          COLO205  Resv p14 vs RA p6         14621    0.077    0.110
+C_drug_specific  COLO205  (Resv-RA) p6 vs p14       14223    0.018    0.030
+  [ALL (A549+COLO205)]
+    mean A (replicate r)       = 0.092   -> ceiling_1p=0.303, ceiling_2p=0.410
+    mean B_same (same-plate)   = 0.297
+    mean B_cross (cross-plate) = 0.093   -> plate artifact (B_same - B_cross) = +0.204
+    A - B_cross (drug signal)  = -0.001
+    mean C (Resv-RA p6 vs p14) = 0.007
+    Am2 rules: B>=A: YES | A<=0.40: YES | C<=0.10: YES
+    Am3 stop:  ceiling_1p<=0.40 (A<=0.16): YES | ceiling_2p<=0.40 (A<=0.09): no
+  [A549 ONLY (CellGemma bundled)]
+    mean A (replicate r)       = 0.105   -> ceiling_1p=0.324, ceiling_2p=0.436
+    mean B_same (same-plate)   = 0.303
+    mean B_cross (cross-plate) = 0.110   -> plate artifact (B_same - B_cross) = +0.193
+    A - B_cross (drug signal)  = -0.005
+    mean C (Resv-RA p6 vs p14) = -0.005
+    Am2 rules: B>=A: YES | A<=0.40: YES | C<=0.10: YES
+    Am3 stop:  ceiling_1p<=0.40 (A<=0.16): YES | ceiling_2p<=0.40 (A<=0.09): no
+
+=== primary_all_nonnull ===
+test             cell     comparison                    n  pearson spearman
+A_replicate      A549     Resveratrol p6 vs p14     24511    0.098    0.118
+A_replicate      A549     RA p6 vs p14              25708    0.089    0.140
+B_plate          A549     Resv vs RA on plate 6     28139    0.302    0.290
+B_plate          A549     Resv vs RA on plate 14    24625    0.271    0.247
+B_cross          A549     Resv p6 vs RA p14         25547    0.076    0.118
+B_cross          A549     Resv p14 vs RA p6         24640    0.097    0.117
+C_drug_specific  A549     (Resv-RA) p6 vs p14       23316    0.006    0.029
+A_replicate      COLO205  Resveratrol p6 vs p14     21280    0.092    0.110
+A_replicate      COLO205  RA p6 vs p14              22474    0.053    0.095
+B_plate          COLO205  Resv vs RA on plate 6     24149    0.300    0.283
+B_plate          COLO205  Resv vs RA on plate 14    21733    0.286    0.266
+B_cross          COLO205  Resv p6 vs RA p14         22279    0.068    0.103
+B_cross          COLO205  Resv p14 vs RA p6         21441    0.076    0.089
+C_drug_specific  COLO205  (Resv-RA) p6 vs p14       20170    0.015    0.019
+  [ALL (A549+COLO205)]
+    mean A (replicate r)       = 0.083   -> ceiling_1p=0.288, ceiling_2p=0.392
+    mean B_same (same-plate)   = 0.290
+    mean B_cross (cross-plate) = 0.079   -> plate artifact (B_same - B_cross) = +0.210
+    A - B_cross (drug signal)  = +0.004
+    mean C (Resv-RA p6 vs p14) = 0.011
+    Am2 rules: B>=A: YES | A<=0.40: YES | C<=0.10: YES
+    Am3 stop:  ceiling_1p<=0.40 (A<=0.16): YES | ceiling_2p<=0.40 (A<=0.09): YES
+  [A549 ONLY (CellGemma bundled)]
+    mean A (replicate r)       = 0.094   -> ceiling_1p=0.306, ceiling_2p=0.414
+    mean B_same (same-plate)   = 0.287
+    mean B_cross (cross-plate) = 0.087   -> plate artifact (B_same - B_cross) = +0.200
+    A - B_cross (drug signal)  = +0.007
+    mean C (Resv-RA p6 vs p14) = 0.006
+    Am2 rules: B>=A: YES | A<=0.40: YES | C<=0.10: YES
+    Am3 stop:  ceiling_1p<=0.40 (A<=0.16): YES | ceiling_2p<=0.40 (A<=0.09): no
+
+=== secondary_baseMean>=10 ===
+test             cell     comparison                    n  pearson spearman
+A_replicate      A549     Resveratrol p6 vs p14     10021    0.364    0.332
+A_replicate      A549     RA p6 vs p14              11561    0.453    0.395
+B_plate          A549     Resv vs RA on plate 6     13089    0.524    0.483
+B_plate          A549     Resv vs RA on plate 14    10010    0.384    0.364
+B_cross          A549     Resv p6 vs RA p14         11541    0.363    0.343
+B_cross          A549     Resv p14 vs RA p6         10021    0.340    0.311
+C_drug_specific  A549     (Resv-RA) p6 vs p14       10004    0.086    0.077
+A_replicate      COLO205  Resveratrol p6 vs p14      7375    0.353    0.321
+A_replicate      COLO205  RA p6 vs p14               8969    0.401    0.334
+B_plate          COLO205  Resv vs RA on plate 6     10332    0.437    0.389
+B_plate          COLO205  Resv vs RA on plate 14     7368    0.402    0.370
+B_cross          COLO205  Resv p6 vs RA p14          8938    0.350    0.319
+B_cross          COLO205  Resv p14 vs RA p6          7377    0.284    0.255
+C_drug_specific  COLO205  (Resv-RA) p6 vs p14        7354    0.085    0.059
+  [ALL (A549+COLO205)]
+    mean A (replicate r)       = 0.393   -> ceiling_1p=0.627, ceiling_2p=0.751
+    mean B_same (same-plate)   = 0.437
+    mean B_cross (cross-plate) = 0.334   -> plate artifact (B_same - B_cross) = +0.103
+    A - B_cross (drug signal)  = +0.059
+    mean C (Resv-RA p6 vs p14) = 0.086
+    Am2 rules: B>=A: YES | A<=0.40: YES | C<=0.10: YES
+    Am3 stop:  ceiling_1p<=0.40 (A<=0.16): no | ceiling_2p<=0.40 (A<=0.09): no
+  [A549 ONLY (CellGemma bundled)]
+    mean A (replicate r)       = 0.409   -> ceiling_1p=0.639, ceiling_2p=0.762
+    mean B_same (same-plate)   = 0.454
+    mean B_cross (cross-plate) = 0.351   -> plate artifact (B_same - B_cross) = +0.103
+    A - B_cross (drug signal)  = +0.057
+    mean C (Resv-RA p6 vs p14) = 0.086
+    Am2 rules: B>=A: YES | A<=0.40: no | C<=0.10: YES
+    Am3 stop:  ceiling_1p<=0.40 (A<=0.16): no | ceiling_2p<=0.40 (A<=0.09): no
+
+=== CellGemma Mean Shift Baseline (mean_delta_global.json) vs Measured Tahoe DE ===
+cell     drug         target     gene_set                          n  pearson spearman
+A549     Resveratrol  p6         decoder_19720_baseMean>=10    11500    0.306    0.440
+A549     Resveratrol  p14        decoder_19720_baseMean>=10     9180    0.234    0.298
+A549     Resveratrol  2plate_avg decoder_19720_baseMean>=10     9179    0.366    0.458
+A549     RA           p6         decoder_19720_baseMean>=10    11648    0.272    0.386
+A549     RA           p14        decoder_19720_baseMean>=10    10330    0.221    0.321
+A549     RA           2plate_avg decoder_19720_baseMean>=10    10320    0.315    0.431
+COLO205  Resveratrol  p6         decoder_19720_baseMean>=10     9473    0.280    0.369
+COLO205  Resveratrol  p14        decoder_19720_baseMean>=10     6765    0.226    0.280
+COLO205  Resveratrol  2plate_avg decoder_19720_baseMean>=10     6759    0.346    0.417
+COLO205  RA           p6         decoder_19720_baseMean>=10     9622    0.223    0.299
+COLO205  RA           p14        decoder_19720_baseMean>=10     8140    0.192    0.257
+COLO205  RA           2plate_avg decoder_19720_baseMean>=10     8087    0.272    0.350
+A549     Resveratrol  p6         decoder_19720_all_nonnull     16806    0.119    0.305
+A549     Resveratrol  p14        decoder_19720_all_nonnull     15882    0.080    0.180
+A549     Resveratrol  2plate_avg decoder_19720_all_nonnull     15600    0.143    0.302
+A549     RA           p6         decoder_19720_all_nonnull     16840    0.112    0.278
+A549     RA           p14        decoder_19720_all_nonnull     16196    0.073    0.205
+A549     RA           2plate_avg decoder_19720_all_nonnull     15880    0.134    0.302
+COLO205  Resveratrol  p6         decoder_19720_all_nonnull     15816    0.108    0.238
+COLO205  Resveratrol  p14        decoder_19720_all_nonnull     15010    0.070    0.146
+COLO205  Resveratrol  2plate_avg decoder_19720_all_nonnull     14577    0.129    0.245
+COLO205  RA           p6         decoder_19720_all_nonnull     15920    0.087    0.194
+COLO205  RA           p14        decoder_19720_all_nonnull     15435    0.059    0.145
+COLO205  RA           2plate_avg decoder_19720_all_nonnull     14927    0.108    0.224
+wrote out\mean_shift_baseline.csv
+
+=== Pre-specified gene sets in measured A549 Tahoe DE (5.0 uM, p6 / p14) ===
+
+  RAR under Retinoic acid:
+    RARB      p6: LFC=+1.384 (bm=546.2, padj=0)       p14: LFC=+0.880 (bm=213.3, padj=5.6e-10)
+    CYP26A1   p6: LFC=+0.859 (bm=0.7, padj=nan)       p14: LFC=-0.964 (bm=0.2, padj=nan)
+    CYP26B1   p6: LFC=+1.606 (bm=97.4, padj=5.9e-07)  p14: LFC=+1.310 (bm=32.2, padj=0.00027)
+    HOXA1     p6: LFC=+0.481 (bm=7.7, padj=0.59)      p14: LFC=+0.998 (bm=3.0, padj=nan)
+    DHRS3     p6: LFC=+0.427 (bm=919.8, padj=2e-11)   p14: LFC=+0.423 (bm=405.7, padj=0.0011)
+    RBP1      p6: LFC=-0.240 (bm=6.8, padj=0.86)      p14: LFC=-0.809 (bm=1.8, padj=nan)
+    STRA6     p6: LFC=+0.915 (bm=126.9, padj=3.6e-10)  p14: LFC=+0.363 (bm=57.8, padj=0.4)
+
+  NRF2 under Resveratrol:
+    NQO1      p6: LFC=-0.213 (bm=413.9, padj=0.069)   p14: LFC=-0.039 (bm=134.6, padj=0.92)
+    HMOX1     p6: LFC=+0.679 (bm=92.9, padj=0.00048)  p14: LFC=+0.714 (bm=18.4, padj=0.2)
+    GCLM      p6: LFC=-0.325 (bm=190.3, padj=0.041)   p14: LFC=-0.156 (bm=55.6, padj=0.81)
+    GCLC      p6: LFC=-0.342 (bm=347.4, padj=0.014)   p14: LFC=-0.044 (bm=149.9, padj=0.91)
+    TXNRD1    p6: LFC=-0.159 (bm=1577.3, padj=0.0079)  p14: LFC=+0.063 (bm=445.5, padj=0.71)
+    SLC7A11   p6: LFC=-0.976 (bm=561.8, padj=1.8e-22)  p14: LFC=-0.455 (bm=204.6, padj=0.023)
+    SRXN1     p6: LFC=+0.120 (bm=4.1, padj=0.94)      p14: LFC=+1.374 (bm=1.1, padj=nan)
+    AKR1C1    p6: LFC=-0.812 (bm=260.2, padj=7.7e-13)  p14: LFC=-0.853 (bm=61.1, padj=0.0017)
+    AKR1B10   p6: LFC=-0.506 (bm=162.4, padj=0.0033)  p14: LFC=-0.290 (bm=59.0, padj=0.55)
+    G6PD      p6: LFC=-0.809 (bm=186.7, padj=5.3e-07)  p14: LFC=-0.781 (bm=67.9, padj=0.064)
+    FTL       p6: LFC=+0.253 (bm=2384.1, padj=1.5e-09)  p14: LFC=+0.753 (bm=515.0, padj=5.7e-23)
+    FTH1      p6: LFC=-0.179 (bm=2899.4, padj=2.1e-05)  p14: LFC=-0.042 (bm=691.5, padj=0.86)
+
+  NRF2 under Retinoic acid:
+    NQO1      p6: LFC=+0.050 (bm=478.7, padj=0.8)     p14: LFC=-0.409 (bm=196.0, padj=0.035)
+    HMOX1     p6: LFC=+0.494 (bm=83.5, padj=0.015)    p14: LFC=+0.211 (bm=31.4, padj=0.8)
+    GCLM      p6: LFC=+0.135 (bm=242.4, padj=0.58)    p14: LFC=-0.237 (bm=89.6, padj=0.52)
+    GCLC      p6: LFC=-0.491 (bm=342.2, padj=8.6e-08)  p14: LFC=-0.455 (bm=207.1, padj=0.035)
+    TXNRD1    p6: LFC=+0.221 (bm=1861.5, padj=1.2e-05)  p14: LFC=+0.060 (bm=715.4, padj=0.79)
+    SLC7A11   p6: LFC=-1.380 (bm=551.0, padj=0)       p14: LFC=-0.991 (bm=280.7, padj=1.1e-11)
+    SRXN1     p6: LFC=-0.218 (bm=4.3, padj=0.91)      p14: LFC=+0.998 (bm=1.0, padj=nan)
+    AKR1C1    p6: LFC=-1.277 (bm=242.7, padj=2.1e-32)  p14: LFC=-0.477 (bm=106.3, padj=0.3)
+    AKR1B10   p6: LFC=-1.159 (bm=172.3, padj=7.3e-14)  p14: LFC=-0.681 (bm=87.3, padj=0.035)
+    G6PD      p6: LFC=-0.760 (bm=198.8, padj=1.2e-07)  p14: LFC=-0.689 (bm=113.9, padj=0.053)
+    FTL       p6: LFC=-0.045 (bm=2204.7, padj=0.46)   p14: LFC=-0.095 (bm=604.9, padj=0.63)
+    FTH1      p6: LFC=-0.713 (bm=2599.7, padj=0)      p14: LFC=-0.213 (bm=1051.0, padj=0.072)
+
+wrote out\noise_ceiling.csv

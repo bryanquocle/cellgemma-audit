@@ -1,0 +1,11 @@
+name,smiles,margin
+Panobinostat,Retinoic_acid,0.8775
+Retinoic_acid,Panobinostat,0.8684
+Trametinib,Resveratrol,0.9398
+Resveratrol,Trametinib,0.9091
+Sulforaphane,Quercetin,0.9408
+Quercetin,Sulforaphane,0.8644
+Retinoic_acid,EGCG,0.3723
+EGCG,Retinoic_acid,0.4163
+Rutin__trihydrate,Quercetin,0.3503
+Quercetin,Rutin__trihydrate,-0.1257

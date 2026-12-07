@@ -1,0 +1,3 @@
+battery,generations,up,down,detail
+NRF2_12 (pre-registered),77,45,161,AKR1B10 up4/dn0; AKR1C1 up0/dn33; FTH1 up2/dn52; FTL up37/dn9; G6PD up0/dn15; GCLC up0/dn3; HMOX1 up1/dn0; NQO1 up0/dn5; SLC7A11 up1/dn44
+NRF2_inducible_10,77,6,100,AKR1B10 up4/dn0; AKR1C1 up0/dn33; G6PD up0/dn15; GCLC up0/dn3; HMOX1 up1/dn0; NQO1 up0/dn5; SLC7A11 up1/dn44

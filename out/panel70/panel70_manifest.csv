@@ -1,0 +1,129 @@
+compound,compound_class,tahoe_status,max_tanimoto,condition_id,prompt_drug_name,smiles,concentration_um,cell_idx,filename_stem
+Kaempferol,Flavonols,absent,0.3676,Unknown__SMI_Kaempferol_rdkit__5uM,Unknown,O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)cc(O)c12,5,0,Unknown__SMI_Kaempferol_rdkit__5uM__cell00
+Kaempferol,Flavonols,absent,0.3676,Unknown__SMI_Kaempferol_rdkit__5uM,Unknown,O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)cc(O)c12,5,1,Unknown__SMI_Kaempferol_rdkit__5uM__cell01
+Fisetin,Flavonols,absent,0.3380,Unknown__SMI_Fisetin_rdkit__5uM,Unknown,O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)ccc12,5,0,Unknown__SMI_Fisetin_rdkit__5uM__cell00
+Fisetin,Flavonols,absent,0.3380,Unknown__SMI_Fisetin_rdkit__5uM,Unknown,O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)ccc12,5,1,Unknown__SMI_Fisetin_rdkit__5uM__cell01
+Myricetin,Flavonols,absent,0.3529,Unknown__SMI_Myricetin_rdkit__5uM,Unknown,O=c1c(O)c(-c2cc(O)c(O)c(O)c2)oc2cc(O)cc(O)c12,5,0,Unknown__SMI_Myricetin_rdkit__5uM__cell00
+Myricetin,Flavonols,absent,0.3529,Unknown__SMI_Myricetin_rdkit__5uM,Unknown,O=c1c(O)c(-c2cc(O)c(O)c(O)c2)oc2cc(O)cc(O)c12,5,1,Unknown__SMI_Myricetin_rdkit__5uM__cell01
+Apigenin,Flavones,absent,0.3500,Unknown__SMI_Apigenin_rdkit__5uM,Unknown,O=c1cc(-c2ccc(O)cc2)oc2cc(O)cc(O)c12,5,0,Unknown__SMI_Apigenin_rdkit__5uM__cell00
+Apigenin,Flavones,absent,0.3500,Unknown__SMI_Apigenin_rdkit__5uM,Unknown,O=c1cc(-c2ccc(O)cc2)oc2cc(O)cc(O)c12,5,1,Unknown__SMI_Apigenin_rdkit__5uM__cell01
+Luteolin,Flavones,absent,0.3623,Unknown__SMI_Luteolin_rdkit__5uM,Unknown,O=c1cc(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,5,0,Unknown__SMI_Luteolin_rdkit__5uM__cell00
+Luteolin,Flavones,absent,0.3623,Unknown__SMI_Luteolin_rdkit__5uM,Unknown,O=c1cc(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,5,1,Unknown__SMI_Luteolin_rdkit__5uM__cell01
+Baicalein,Flavones,absent,0.5185,Unknown__SMI_Baicalein_rdkit__5uM,Unknown,O=c1cc(-c2ccccc2)oc2cc(O)c(O)c(O)c12,5,0,Unknown__SMI_Baicalein_rdkit__5uM__cell00
+Baicalein,Flavones,absent,0.5185,Unknown__SMI_Baicalein_rdkit__5uM,Unknown,O=c1cc(-c2ccccc2)oc2cc(O)c(O)c(O)c12,5,1,Unknown__SMI_Baicalein_rdkit__5uM__cell01
+Chrysin,Flavones,absent,0.4386,Unknown__SMI_Chrysin_rdkit__5uM,Unknown,O=c1cc(-c2ccccc2)oc2cc(O)cc(O)c12,5,0,Unknown__SMI_Chrysin_rdkit__5uM__cell00
+Chrysin,Flavones,absent,0.4386,Unknown__SMI_Chrysin_rdkit__5uM,Unknown,O=c1cc(-c2ccccc2)oc2cc(O)cc(O)c12,5,1,Unknown__SMI_Chrysin_rdkit__5uM__cell01
+Naringenin,Flavanones,absent,0.3889,Unknown__SMI_Naringenin_rdkit__5uM,Unknown,O=C1CC(c2ccc(O)cc2)Oc2cc(O)cc(O)c21,5,0,Unknown__SMI_Naringenin_rdkit__5uM__cell00
+Naringenin,Flavanones,absent,0.3889,Unknown__SMI_Naringenin_rdkit__5uM,Unknown,O=C1CC(c2ccc(O)cc2)Oc2cc(O)cc(O)c21,5,1,Unknown__SMI_Naringenin_rdkit__5uM__cell01
+Hesperetin,Flavanones,absent,0.5652,Unknown__SMI_Hesperetin_rdkit__5uM,Unknown,COc1ccc(C2CC(=O)c3c(O)cc(O)cc3O2)cc1O,5,0,Unknown__SMI_Hesperetin_rdkit__5uM__cell00
+Hesperetin,Flavanones,absent,0.5652,Unknown__SMI_Hesperetin_rdkit__5uM,Unknown,COc1ccc(C2CC(=O)c3c(O)cc(O)cc3O2)cc1O,5,1,Unknown__SMI_Hesperetin_rdkit__5uM__cell01
+Cyanidin,Anthocyanidins,absent,0.2326,Unknown__SMI_Cyanidin_rdkit__5uM,Unknown,Oc1cc(O)c2cc(O)c(-c3ccc(O)c(O)c3)[o+]c2c1,5,0,Unknown__SMI_Cyanidin_rdkit__5uM__cell00
+Cyanidin,Anthocyanidins,absent,0.2326,Unknown__SMI_Cyanidin_rdkit__5uM,Unknown,Oc1cc(O)c2cc(O)c(-c3ccc(O)c(O)c3)[o+]c2c1,5,1,Unknown__SMI_Cyanidin_rdkit__5uM__cell01
+Delphinidin,Anthocyanidins,absent,0.2500,Unknown__SMI_Delphinidin_rdkit__5uM,Unknown,Oc1cc(O)c2cc(O)c(-c3cc(O)c(O)c(O)c3)[o+]c2c1,5,0,Unknown__SMI_Delphinidin_rdkit__5uM__cell00
+Delphinidin,Anthocyanidins,absent,0.2500,Unknown__SMI_Delphinidin_rdkit__5uM,Unknown,Oc1cc(O)c2cc(O)c(-c3cc(O)c(O)c(O)c3)[o+]c2c1,5,1,Unknown__SMI_Delphinidin_rdkit__5uM__cell01
+Pelargonidin,Anthocyanidins,absent,0.2703,Unknown__SMI_Pelargonidin_rdkit__5uM,Unknown,Oc1ccc(-c2[o+]c3cc(O)cc(O)c3cc2O)cc1,5,0,Unknown__SMI_Pelargonidin_rdkit__5uM__cell00
+Pelargonidin,Anthocyanidins,absent,0.2703,Unknown__SMI_Pelargonidin_rdkit__5uM,Unknown,Oc1ccc(-c2[o+]c3cc(O)cc(O)c3cc2O)cc1,5,1,Unknown__SMI_Pelargonidin_rdkit__5uM__cell01
+Malvidin,Anthocyanidins,absent,0.2308,Unknown__SMI_Malvidin_rdkit__5uM,Unknown,COc1cc(-c2[o+]c3cc(O)cc(O)c3cc2O)cc(OC)c1O,5,0,Unknown__SMI_Malvidin_rdkit__5uM__cell00
+Malvidin,Anthocyanidins,absent,0.2308,Unknown__SMI_Malvidin_rdkit__5uM,Unknown,COc1cc(-c2[o+]c3cc(O)cc(O)c3cc2O)cc(OC)c1O,5,1,Unknown__SMI_Malvidin_rdkit__5uM__cell01
+Epicatechin,Flavan-3-ols,absent,0.2317,Unknown__SMI_Epicatechin_rdkit__5uM,Unknown,Oc1cc(O)c2c(c1)OC(c1ccc(O)c(O)c1)C(O)C2,5,0,Unknown__SMI_Epicatechin_rdkit__5uM__cell00
+Epicatechin,Flavan-3-ols,absent,0.2317,Unknown__SMI_Epicatechin_rdkit__5uM,Unknown,Oc1cc(O)c2c(c1)OC(c1ccc(O)c(O)c1)C(O)C2,5,1,Unknown__SMI_Epicatechin_rdkit__5uM__cell01
+Genistein,Isoflavones & Gut Metabolites,absent,0.3898,Unknown__SMI_Genistein_rdkit__5uM,Unknown,O=c1c(-c2ccc(O)cc2)coc2cc(O)cc(O)c12,5,0,Unknown__SMI_Genistein_rdkit__5uM__cell00
+Genistein,Isoflavones & Gut Metabolites,absent,0.3898,Unknown__SMI_Genistein_rdkit__5uM,Unknown,O=c1c(-c2ccc(O)cc2)coc2cc(O)cc(O)c12,5,1,Unknown__SMI_Genistein_rdkit__5uM__cell01
+Daidzein,Isoflavones & Gut Metabolites,absent,0.5385,Unknown__SMI_Daidzein_rdkit__5uM,Unknown,O=c1c(-c2ccc(O)cc2)coc2cc(O)ccc12,5,0,Unknown__SMI_Daidzein_rdkit__5uM__cell00
+Daidzein,Isoflavones & Gut Metabolites,absent,0.5385,Unknown__SMI_Daidzein_rdkit__5uM,Unknown,O=c1c(-c2ccc(O)cc2)coc2cc(O)ccc12,5,1,Unknown__SMI_Daidzein_rdkit__5uM__cell01
+Equol,Isoflavones & Gut Metabolites,absent,0.2143,Unknown__SMI_Equol_rdkit__5uM,Unknown,Oc1ccc(C2CCc3ccc(O)cc3OC2)cc1,5,0,Unknown__SMI_Equol_rdkit__5uM__cell00
+Equol,Isoflavones & Gut Metabolites,absent,0.2143,Unknown__SMI_Equol_rdkit__5uM,Unknown,Oc1ccc(C2CCc3ccc(O)cc3OC2)cc1,5,1,Unknown__SMI_Equol_rdkit__5uM__cell01
+Ellagic acid,Isoflavones & Gut Metabolites,absent,0.2903,Unknown__SMI_Ellagic_acid_rdkit__5uM,Unknown,O=c1oc2c(O)c(O)cc3c(=O)oc4c(O)c(O)cc1c4c23,5,0,Unknown__SMI_Ellagic_acid_rdkit__5uM__cell00
+Ellagic acid,Isoflavones & Gut Metabolites,absent,0.2903,Unknown__SMI_Ellagic_acid_rdkit__5uM,Unknown,O=c1oc2c(O)c(O)cc3c(=O)oc4c(O)c(O)cc1c4c23,5,1,Unknown__SMI_Ellagic_acid_rdkit__5uM__cell01
+Urolithin A,Isoflavones & Gut Metabolites,absent,0.2295,Unknown__SMI_Urolithin_A_rdkit__5uM,Unknown,O=c1oc2cc(O)ccc2c2ccc(O)cc12,5,0,Unknown__SMI_Urolithin_A_rdkit__5uM__cell00
+Urolithin A,Isoflavones & Gut Metabolites,absent,0.2295,Unknown__SMI_Urolithin_A_rdkit__5uM,Unknown,O=c1oc2cc(O)ccc2c2ccc(O)cc12,5,1,Unknown__SMI_Urolithin_A_rdkit__5uM__cell01
+Urolithin B,Isoflavones & Gut Metabolites,absent,0.2391,Unknown__SMI_Urolithin_B_rdkit__5uM,Unknown,O=c1oc2ccccc2c2ccc(O)cc12,5,0,Unknown__SMI_Urolithin_B_rdkit__5uM__cell00
+Urolithin B,Isoflavones & Gut Metabolites,absent,0.2391,Unknown__SMI_Urolithin_B_rdkit__5uM,Unknown,O=c1oc2ccccc2c2ccc(O)cc12,5,1,Unknown__SMI_Urolithin_B_rdkit__5uM__cell01
+Enterodiol,Isoflavones & Gut Metabolites,absent,0.3421,Unknown__SMI_Enterodiol_rdkit__5uM,Unknown,OCC(Cc1cccc(O)c1)C(CO)Cc1cccc(O)c1,5,0,Unknown__SMI_Enterodiol_rdkit__5uM__cell00
+Enterodiol,Isoflavones & Gut Metabolites,absent,0.3421,Unknown__SMI_Enterodiol_rdkit__5uM,Unknown,OCC(Cc1cccc(O)c1)C(CO)Cc1cccc(O)c1,5,1,Unknown__SMI_Enterodiol_rdkit__5uM__cell01
+Enterolactone,Isoflavones & Gut Metabolites,absent,0.2500,Unknown__SMI_Enterolactone_rdkit__5uM,Unknown,O=C1OCC(Cc2cccc(O)c2)C1Cc1cccc(O)c1,5,0,Unknown__SMI_Enterolactone_rdkit__5uM__cell00
+Enterolactone,Isoflavones & Gut Metabolites,absent,0.2500,Unknown__SMI_Enterolactone_rdkit__5uM,Unknown,O=C1OCC(Cc2cccc(O)c2)C1Cc1cccc(O)c1,5,1,Unknown__SMI_Enterolactone_rdkit__5uM__cell01
+Hydroxytyrosol,Isoflavones & Gut Metabolites,absent,0.3684,Unknown__SMI_Hydroxytyrosol_rdkit__5uM,Unknown,OCCc1ccc(O)c(O)c1,5,0,Unknown__SMI_Hydroxytyrosol_rdkit__5uM__cell00
+Hydroxytyrosol,Isoflavones & Gut Metabolites,absent,0.3684,Unknown__SMI_Hydroxytyrosol_rdkit__5uM,Unknown,OCCc1ccc(O)c(O)c1,5,1,Unknown__SMI_Hydroxytyrosol_rdkit__5uM__cell01
+Pterostilbene,Stilbenoids,absent,0.6296,Unknown__SMI_Pterostilbene_rdkit__5uM,Unknown,COc1cc(C=Cc2ccc(O)cc2)cc(OC)c1,5,0,Unknown__SMI_Pterostilbene_rdkit__5uM__cell00
+Pterostilbene,Stilbenoids,absent,0.6296,Unknown__SMI_Pterostilbene_rdkit__5uM,Unknown,COc1cc(C=Cc2ccc(O)cc2)cc(OC)c1,5,1,Unknown__SMI_Pterostilbene_rdkit__5uM__cell01
+Curcumin,Curcuminoids & Phenolic Acids,absent,0.7429,Unknown__SMI_Curcumin_rdkit__5uM,Unknown,COc1cc(C=CC(=O)CC(=O)C=Cc2ccc(O)c(OC)c2)ccc1O,5,0,Unknown__SMI_Curcumin_rdkit__5uM__cell00
+Curcumin,Curcuminoids & Phenolic Acids,absent,0.7429,Unknown__SMI_Curcumin_rdkit__5uM,Unknown,COc1cc(C=CC(=O)CC(=O)C=Cc2ccc(O)c(OC)c2)ccc1O,5,1,Unknown__SMI_Curcumin_rdkit__5uM__cell01
+Piperine,Curcuminoids & Phenolic Acids,absent,0.2321,Unknown__SMI_Piperine_rdkit__5uM,Unknown,O=C(C=CC=Cc1ccc2c(c1)OCO2)N1CCCCC1,5,0,Unknown__SMI_Piperine_rdkit__5uM__cell00
+Piperine,Curcuminoids & Phenolic Acids,absent,0.2321,Unknown__SMI_Piperine_rdkit__5uM,Unknown,O=C(C=CC=Cc1ccc2c(c1)OCO2)N1CCCCC1,5,1,Unknown__SMI_Piperine_rdkit__5uM__cell01
+Caffeic acid,Curcuminoids & Phenolic Acids,absent,0.6364,Unknown__SMI_Caffeic_acid_rdkit__5uM,Unknown,O=C(O)C=Cc1ccc(O)c(O)c1,5,0,Unknown__SMI_Caffeic_acid_rdkit__5uM__cell00
+Caffeic acid,Curcuminoids & Phenolic Acids,absent,0.6364,Unknown__SMI_Caffeic_acid_rdkit__5uM,Unknown,O=C(O)C=Cc1ccc(O)c(O)c1,5,1,Unknown__SMI_Caffeic_acid_rdkit__5uM__cell01
+Chlorogenic acid,Curcuminoids & Phenolic Acids,absent,0.3393,Unknown__SMI_Chlorogenic_acid_rdkit__5uM,Unknown,O=C(C=Cc1ccc(O)c(O)c1)OC1CC(O)(C(=O)O)CC(O)C1O,5,0,Unknown__SMI_Chlorogenic_acid_rdkit__5uM__cell00
+Chlorogenic acid,Curcuminoids & Phenolic Acids,absent,0.3393,Unknown__SMI_Chlorogenic_acid_rdkit__5uM,Unknown,O=C(C=Cc1ccc(O)c(O)c1)OC1CC(O)(C(=O)O)CC(O)C1O,5,1,Unknown__SMI_Chlorogenic_acid_rdkit__5uM__cell01
+Rosmarinic acid,Curcuminoids & Phenolic Acids,absent,0.3800,Unknown__SMI_Rosmarinic_acid_rdkit__5uM,Unknown,O=C(C=Cc1ccc(O)c(O)c1)OC(Cc1ccc(O)c(O)c1)C(=O)O,5,0,Unknown__SMI_Rosmarinic_acid_rdkit__5uM__cell00
+Rosmarinic acid,Curcuminoids & Phenolic Acids,absent,0.3800,Unknown__SMI_Rosmarinic_acid_rdkit__5uM,Unknown,O=C(C=Cc1ccc(O)c(O)c1)OC(Cc1ccc(O)c(O)c1)C(=O)O,5,1,Unknown__SMI_Rosmarinic_acid_rdkit__5uM__cell01
+Alliin,Allium Cysteine Sulfoxides,absent,0.2069,Unknown__SMI_Alliin_rdkit__5uM,Unknown,C=CCS(=O)CC(N)C(=O)O,5,0,Unknown__SMI_Alliin_rdkit__5uM__cell00
+Alliin,Allium Cysteine Sulfoxides,absent,0.2069,Unknown__SMI_Alliin_rdkit__5uM,Unknown,C=CCS(=O)CC(N)C(=O)O,5,1,Unknown__SMI_Alliin_rdkit__5uM__cell01
+Isoalliin,Allium Cysteine Sulfoxides,absent,0.2453,Unknown__SMI_Isoalliin_rdkit__5uM,Unknown,CC=CS(=O)CC(N)C(=O)O,5,0,Unknown__SMI_Isoalliin_rdkit__5uM__cell00
+Isoalliin,Allium Cysteine Sulfoxides,absent,0.2453,Unknown__SMI_Isoalliin_rdkit__5uM,Unknown,CC=CS(=O)CC(N)C(=O)O,5,1,Unknown__SMI_Isoalliin_rdkit__5uM__cell01
+Methiin,Allium Cysteine Sulfoxides,absent,0.2449,Unknown__SMI_Methiin_rdkit__5uM,Unknown,CS(=O)CC(N)C(=O)O,5,0,Unknown__SMI_Methiin_rdkit__5uM__cell00
+Methiin,Allium Cysteine Sulfoxides,absent,0.2449,Unknown__SMI_Methiin_rdkit__5uM,Unknown,CS(=O)CC(N)C(=O)O,5,1,Unknown__SMI_Methiin_rdkit__5uM__cell01
+Propiin,Allium Cysteine Sulfoxides,absent,0.2333,Unknown__SMI_Propiin_rdkit__5uM,Unknown,CCCS(=O)CC(N)C(=O)O,5,0,Unknown__SMI_Propiin_rdkit__5uM__cell00
+Propiin,Allium Cysteine Sulfoxides,absent,0.2333,Unknown__SMI_Propiin_rdkit__5uM,Unknown,CCCS(=O)CC(N)C(=O)O,5,1,Unknown__SMI_Propiin_rdkit__5uM__cell01
+S-Allylcysteine,Allium Cysteine Sulfoxides,absent,0.2549,Unknown__SMI_S_Allylcysteine_rdkit__5uM,Unknown,C=CCSCC(N)C(=O)O,5,0,Unknown__SMI_S_Allylcysteine_rdkit__5uM__cell00
+S-Allylcysteine,Allium Cysteine Sulfoxides,absent,0.2549,Unknown__SMI_S_Allylcysteine_rdkit__5uM,Unknown,C=CCSCC(N)C(=O)O,5,1,Unknown__SMI_S_Allylcysteine_rdkit__5uM__cell01
+Allicin,Allium Thiosulfinates,absent,0.0820,Unknown__SMI_Allicin_rdkit__5uM,Unknown,C=CCSS(=O)CC=C,5,0,Unknown__SMI_Allicin_rdkit__5uM__cell00
+Allicin,Allium Thiosulfinates,absent,0.0820,Unknown__SMI_Allicin_rdkit__5uM,Unknown,C=CCSS(=O)CC=C,5,1,Unknown__SMI_Allicin_rdkit__5uM__cell01
+Dimethyl thiosulfinate,Allium Thiosulfinates,absent,0.1250,Unknown__SMI_Dimethyl_thiosulfinate_rdkit__5uM,Unknown,CSS(C)=O,5,0,Unknown__SMI_Dimethyl_thiosulfinate_rdkit__5uM__cell00
+Dimethyl thiosulfinate,Allium Thiosulfinates,absent,0.1250,Unknown__SMI_Dimethyl_thiosulfinate_rdkit__5uM,Unknown,CSS(C)=O,5,1,Unknown__SMI_Dimethyl_thiosulfinate_rdkit__5uM__cell01
+Dipropyl thiosulfinate,Allium Thiosulfinates,absent,0.1096,Unknown__SMI_Dipropyl_thiosulfinate_rdkit__5uM,Unknown,CCCSS(=O)CCC,5,0,Unknown__SMI_Dipropyl_thiosulfinate_rdkit__5uM__cell00
+Dipropyl thiosulfinate,Allium Thiosulfinates,absent,0.1096,Unknown__SMI_Dipropyl_thiosulfinate_rdkit__5uM,Unknown,CCCSS(=O)CCC,5,1,Unknown__SMI_Dipropyl_thiosulfinate_rdkit__5uM__cell01
+Allyl methyl thiosulfinate,Allium Thiosulfinates,absent,0.1017,Unknown__SMI_Allyl_methyl_thiosulfinate_rdkit__5uM,Unknown,C=CCSS(C)=O,5,0,Unknown__SMI_Allyl_methyl_thiosulfinate_rdkit__5uM__cell00
+Allyl methyl thiosulfinate,Allium Thiosulfinates,absent,0.1017,Unknown__SMI_Allyl_methyl_thiosulfinate_rdkit__5uM,Unknown,C=CCSS(C)=O,5,1,Unknown__SMI_Allyl_methyl_thiosulfinate_rdkit__5uM__cell01
+Methyl allyl thiosulfinate,Allium Thiosulfinates,absent,0.1017,Unknown__SMI_Methyl_allyl_thiosulfinate_rdkit__5uM,Unknown,C=CCS(=O)SC,5,0,Unknown__SMI_Methyl_allyl_thiosulfinate_rdkit__5uM__cell00
+Methyl allyl thiosulfinate,Allium Thiosulfinates,absent,0.1017,Unknown__SMI_Methyl_allyl_thiosulfinate_rdkit__5uM,Unknown,C=CCS(=O)SC,5,1,Unknown__SMI_Methyl_allyl_thiosulfinate_rdkit__5uM__cell01
+Propyl allyl thiosulfinate,Allium Thiosulfinates,absent,0.1250,Unknown__SMI_Propyl_allyl_thiosulfinate_rdkit__5uM,Unknown,C=CCSS(=O)CCC,5,0,Unknown__SMI_Propyl_allyl_thiosulfinate_rdkit__5uM__cell00
+Propyl allyl thiosulfinate,Allium Thiosulfinates,absent,0.1250,Unknown__SMI_Propyl_allyl_thiosulfinate_rdkit__5uM,Unknown,C=CCSS(=O)CCC,5,1,Unknown__SMI_Propyl_allyl_thiosulfinate_rdkit__5uM__cell01
+1-Propenyl allyl thiosulfinate,Allium Thiosulfinates,absent,0.0952,Unknown__SMI_1_Propenyl_allyl_thiosulfinate_rdkit__5uM,Unknown,C=CCSS(=O)C=CC,5,0,Unknown__SMI_1_Propenyl_allyl_thiosulfinate_rdkit__5uM__cell00
+1-Propenyl allyl thiosulfinate,Allium Thiosulfinates,absent,0.0952,Unknown__SMI_1_Propenyl_allyl_thiosulfinate_rdkit__5uM,Unknown,C=CCSS(=O)C=CC,5,1,Unknown__SMI_1_Propenyl_allyl_thiosulfinate_rdkit__5uM__cell01
+Diallyl sulfide,Allium Downstream Sulfides,absent,0.0656,Unknown__SMI_Diallyl_sulfide_rdkit__5uM,Unknown,C=CCSCC=C,5,0,Unknown__SMI_Diallyl_sulfide_rdkit__5uM__cell00
+Diallyl sulfide,Allium Downstream Sulfides,absent,0.0656,Unknown__SMI_Diallyl_sulfide_rdkit__5uM,Unknown,C=CCSCC=C,5,1,Unknown__SMI_Diallyl_sulfide_rdkit__5uM__cell01
+Diallyl disulfide,Allium Downstream Sulfides,absent,0.0714,Unknown__SMI_Diallyl_disulfide_rdkit__5uM,Unknown,C=CCSSCC=C,5,0,Unknown__SMI_Diallyl_disulfide_rdkit__5uM__cell00
+Diallyl disulfide,Allium Downstream Sulfides,absent,0.0714,Unknown__SMI_Diallyl_disulfide_rdkit__5uM,Unknown,C=CCSSCC=C,5,1,Unknown__SMI_Diallyl_disulfide_rdkit__5uM__cell01
+Diallyl trisulfide,Allium Downstream Sulfides,absent,0.0682,Unknown__SMI_Diallyl_trisulfide_rdkit__5uM,Unknown,C=CCSSSCC=C,5,0,Unknown__SMI_Diallyl_trisulfide_rdkit__5uM__cell00
+Diallyl trisulfide,Allium Downstream Sulfides,absent,0.0682,Unknown__SMI_Diallyl_trisulfide_rdkit__5uM,Unknown,C=CCSSSCC=C,5,1,Unknown__SMI_Diallyl_trisulfide_rdkit__5uM__cell01
+Ajoene,Allium Downstream Sulfides,absent,0.0735,Unknown__SMI_Ajoene_rdkit__5uM,Unknown,C=CCSSC=CCS(=O)CC=C,5,0,Unknown__SMI_Ajoene_rdkit__5uM__cell00
+Ajoene,Allium Downstream Sulfides,absent,0.0735,Unknown__SMI_Ajoene_rdkit__5uM,Unknown,C=CCSSC=CCS(=O)CC=C,5,1,Unknown__SMI_Ajoene_rdkit__5uM__cell01
+S-Allylmercaptocysteine,Allium Downstream Sulfides,absent,0.2549,Unknown__SMI_S_Allylmercaptocysteine_rdkit__5uM,Unknown,C=CCSSCC(N)C(=O)O,5,0,Unknown__SMI_S_Allylmercaptocysteine_rdkit__5uM__cell00
+S-Allylmercaptocysteine,Allium Downstream Sulfides,absent,0.2549,Unknown__SMI_S_Allylmercaptocysteine_rdkit__5uM,Unknown,C=CCSSCC(N)C(=O)O,5,1,Unknown__SMI_S_Allylmercaptocysteine_rdkit__5uM__cell01
+Erucin,Cruciferous ITCs & Indoles,absent,0.1522,Unknown__SMI_Erucin_rdkit__5uM,Unknown,CSCCCCN=C=S,5,0,Unknown__SMI_Erucin_rdkit__5uM__cell00
+Erucin,Cruciferous ITCs & Indoles,absent,0.1522,Unknown__SMI_Erucin_rdkit__5uM,Unknown,CSCCCCN=C=S,5,1,Unknown__SMI_Erucin_rdkit__5uM__cell01
+PEITC,Cruciferous ITCs & Indoles,absent,0.2034,Unknown__SMI_PEITC_rdkit__5uM,Unknown,S=C=NCCc1ccccc1,5,0,Unknown__SMI_PEITC_rdkit__5uM__cell00
+PEITC,Cruciferous ITCs & Indoles,absent,0.2034,Unknown__SMI_PEITC_rdkit__5uM,Unknown,S=C=NCCc1ccccc1,5,1,Unknown__SMI_PEITC_rdkit__5uM__cell01
+AITC,Cruciferous ITCs & Indoles,absent,0.0667,Unknown__SMI_AITC_rdkit__5uM,Unknown,C=CCN=C=S,5,0,Unknown__SMI_AITC_rdkit__5uM__cell00
+AITC,Cruciferous ITCs & Indoles,absent,0.0667,Unknown__SMI_AITC_rdkit__5uM,Unknown,C=CCN=C=S,5,1,Unknown__SMI_AITC_rdkit__5uM__cell01
+Benzyl isothiocyanate,Cruciferous ITCs & Indoles,absent,0.1875,Unknown__SMI_Benzyl_isothiocyanate_rdkit__5uM,Unknown,S=C=NCc1ccccc1,5,0,Unknown__SMI_Benzyl_isothiocyanate_rdkit__5uM__cell00
+Benzyl isothiocyanate,Cruciferous ITCs & Indoles,absent,0.1875,Unknown__SMI_Benzyl_isothiocyanate_rdkit__5uM,Unknown,S=C=NCc1ccccc1,5,1,Unknown__SMI_Benzyl_isothiocyanate_rdkit__5uM__cell01
+Indole-3-carbinol,Cruciferous ITCs & Indoles,absent,0.2436,Unknown__SMI_Indole_3_carbinol_rdkit__5uM,Unknown,OCc1c[nH]c2ccccc12,5,0,Unknown__SMI_Indole_3_carbinol_rdkit__5uM__cell00
+Indole-3-carbinol,Cruciferous ITCs & Indoles,absent,0.2436,Unknown__SMI_Indole_3_carbinol_rdkit__5uM,Unknown,OCc1c[nH]c2ccccc12,5,1,Unknown__SMI_Indole_3_carbinol_rdkit__5uM__cell01
+"3,3'-Diindolylmethane",Cruciferous ITCs & Indoles,absent,0.2308,Unknown__SMI_3_3__Diindolylmethane_rdkit__5uM,Unknown,c1ccc2c(Cc3c[nH]c4ccccc34)c[nH]c2c1,5,0,Unknown__SMI_3_3__Diindolylmethane_rdkit__5uM__cell00
+"3,3'-Diindolylmethane",Cruciferous ITCs & Indoles,absent,0.2308,Unknown__SMI_3_3__Diindolylmethane_rdkit__5uM,Unknown,c1ccc2c(Cc3c[nH]c4ccccc34)c[nH]c2c1,5,1,Unknown__SMI_3_3__Diindolylmethane_rdkit__5uM__cell01
+Berberine,"Alkaloids, Terpenoids & Specialty",in_tahoe_salt_or_parent,1.0000,Unknown__SMI_Berberine_rdkit__5uM,Unknown,COc1ccc2cc3[n+](cc2c1OC)CCc1cc2c(cc1-3)OCO2,5,0,Unknown__SMI_Berberine_rdkit__5uM__cell00
+Berberine,"Alkaloids, Terpenoids & Specialty",in_tahoe_salt_or_parent,1.0000,Unknown__SMI_Berberine_rdkit__5uM,Unknown,COc1ccc2cc3[n+](cc2c1OC)CCc1cc2c(cc1-3)OCO2,5,1,Unknown__SMI_Berberine_rdkit__5uM__cell01
+Withaferin A,"Alkaloids, Terpenoids & Specialty",absent,0.2283,Unknown__SMI_Withaferin_A_rdkit__5uM,Unknown,CC1=C(CO)C(=O)OC(C(C)C2CCC3C4CC5OC56C(O)C(=O)C=CC6(C)C4CCC23C)C1,5,0,Unknown__SMI_Withaferin_A_rdkit__5uM__cell00
+Withaferin A,"Alkaloids, Terpenoids & Specialty",absent,0.2283,Unknown__SMI_Withaferin_A_rdkit__5uM,Unknown,CC1=C(CO)C(=O)OC(C(C)C2CCC3C4CC5OC56C(O)C(=O)C=CC6(C)C4CCC23C)C1,5,1,Unknown__SMI_Withaferin_A_rdkit__5uM__cell01
+Ursolic acid,"Alkaloids, Terpenoids & Specialty",absent,0.4306,Unknown__SMI_Ursolic_acid_rdkit__5uM,Unknown,CC1CCC2(C(=O)O)CCC3(C)C(=CCC4C5(C)CCC(O)C(C)(C)C5CCC43C)C2C1C,5,0,Unknown__SMI_Ursolic_acid_rdkit__5uM__cell00
+Ursolic acid,"Alkaloids, Terpenoids & Specialty",absent,0.4306,Unknown__SMI_Ursolic_acid_rdkit__5uM,Unknown,CC1CCC2(C(=O)O)CCC3(C)C(=CCC4C5(C)CCC(O)C(C)(C)C5CCC43C)C2C1C,5,1,Unknown__SMI_Ursolic_acid_rdkit__5uM__cell01
+Carnosic acid,"Alkaloids, Terpenoids & Specialty",absent,0.2222,Unknown__SMI_Carnosic_acid_rdkit__5uM,Unknown,CC(C)c1cc2c(c(O)c1O)C1(C(=O)O)CCCC(C)(C)C1CC2,5,0,Unknown__SMI_Carnosic_acid_rdkit__5uM__cell00
+Carnosic acid,"Alkaloids, Terpenoids & Specialty",absent,0.2222,Unknown__SMI_Carnosic_acid_rdkit__5uM,Unknown,CC(C)c1cc2c(c(O)c1O)C1(C(=O)O)CCCC(C)(C)C1CC2,5,1,Unknown__SMI_Carnosic_acid_rdkit__5uM__cell01
+Ergothioneine,"Alkaloids, Terpenoids & Specialty",absent,0.2162,Unknown__SMI_Ergothioneine_rdkit__5uM,Unknown,C[N+](C)(C)C(Cc1c[nH]c(=S)[nH]1)C(=O)[O-],5,0,Unknown__SMI_Ergothioneine_rdkit__5uM__cell00
+Ergothioneine,"Alkaloids, Terpenoids & Specialty",absent,0.2162,Unknown__SMI_Ergothioneine_rdkit__5uM,Unknown,C[N+](C)(C)C(Cc1c[nH]c(=S)[nH]1)C(=O)[O-],5,1,Unknown__SMI_Ergothioneine_rdkit__5uM__cell01
+Capsaicin,"Alkaloids, Terpenoids & Specialty",absent,0.3393,Unknown__SMI_Capsaicin_rdkit__5uM,Unknown,COc1cc(CNC(=O)CCCCC=CC(C)C)ccc1O,5,0,Unknown__SMI_Capsaicin_rdkit__5uM__cell00
+Capsaicin,"Alkaloids, Terpenoids & Specialty",absent,0.3393,Unknown__SMI_Capsaicin_rdkit__5uM,Unknown,COc1cc(CNC(=O)CCCCC=CC(C)C)ccc1O,5,1,Unknown__SMI_Capsaicin_rdkit__5uM__cell01
+6-Gingerol,"Alkaloids, Terpenoids & Specialty",absent,0.3273,Unknown__SMI_6_Gingerol_rdkit__5uM,Unknown,CCCCCC(O)CC(=O)CCc1ccc(O)c(OC)c1,5,0,Unknown__SMI_6_Gingerol_rdkit__5uM__cell00
+6-Gingerol,"Alkaloids, Terpenoids & Specialty",absent,0.3273,Unknown__SMI_6_Gingerol_rdkit__5uM,Unknown,CCCCCC(O)CC(=O)CCc1ccc(O)c(OC)c1,5,1,Unknown__SMI_6_Gingerol_rdkit__5uM__cell01
+Astaxanthin,"Alkaloids, Terpenoids & Specialty",absent,0.4340,Unknown__SMI_Astaxanthin_rdkit__5uM,Unknown,CC(C=CC=C(C)C=CC1=C(C)C(=O)C(O)CC1(C)C)=CC=CC=C(C)C=CC=C(C)C=CC1=C(C)C(=O)C(O)CC1(C)C,5,0,Unknown__SMI_Astaxanthin_rdkit__5uM__cell00
+Astaxanthin,"Alkaloids, Terpenoids & Specialty",absent,0.4340,Unknown__SMI_Astaxanthin_rdkit__5uM,Unknown,CC(C=CC=C(C)C=CC1=C(C)C(=O)C(O)CC1(C)C)=CC=CC=C(C)C=CC=C(C)C=CC1=C(C)C(=O)C(O)CC1(C)C,5,1,Unknown__SMI_Astaxanthin_rdkit__5uM__cell01
+Lutein,"Alkaloids, Terpenoids & Specialty",absent,0.3692,Unknown__SMI_Lutein_rdkit__5uM,Unknown,CC(C=CC=C(C)C=CC1=C(C)CC(O)CC1(C)C)=CC=CC=C(C)C=CC=C(C)C=CC1C(C)=CC(O)CC1(C)C,5,0,Unknown__SMI_Lutein_rdkit__5uM__cell00
+Lutein,"Alkaloids, Terpenoids & Specialty",absent,0.3692,Unknown__SMI_Lutein_rdkit__5uM,Unknown,CC(C=CC=C(C)C=CC1=C(C)CC(O)CC1(C)C)=CC=CC=C(C)C=CC=C(C)C=CC1C(C)=CC(O)CC1(C)C,5,1,Unknown__SMI_Lutein_rdkit__5uM__cell01
+Zeaxanthin,"Alkaloids, Terpenoids & Specialty",absent,0.4800,Unknown__SMI_Zeaxanthin_rdkit__5uM,Unknown,CC(C=CC=C(C)C=CC1=C(C)CC(O)CC1(C)C)=CC=CC=C(C)C=CC=C(C)C=CC1=C(C)CC(O)CC1(C)C,5,0,Unknown__SMI_Zeaxanthin_rdkit__5uM__cell00
+Zeaxanthin,"Alkaloids, Terpenoids & Specialty",absent,0.4800,Unknown__SMI_Zeaxanthin_rdkit__5uM,Unknown,CC(C=CC=C(C)C=CC1=C(C)CC(O)CC1(C)C)=CC=CC=C(C)C=CC=C(C)C=CC1=C(C)CC(O)CC1(C)C,5,1,Unknown__SMI_Zeaxanthin_rdkit__5uM__cell01
+Lycopene,"Alkaloids, Terpenoids & Specialty",absent,0.6286,Unknown__SMI_Lycopene_rdkit__5uM,Unknown,CC(C)=CCCC(C)=CC=CC(C)=CC=CC(C)=CC=CC=C(C)C=CC=C(C)C=CC=C(C)CCC=C(C)C,5,0,Unknown__SMI_Lycopene_rdkit__5uM__cell00
+Lycopene,"Alkaloids, Terpenoids & Specialty",absent,0.6286,Unknown__SMI_Lycopene_rdkit__5uM,Unknown,CC(C)=CCCC(C)=CC=CC(C)=CC=CC(C)=CC=CC=C(C)C=CC=C(C)C=CC=C(C)CCC=C(C)C,5,1,Unknown__SMI_Lycopene_rdkit__5uM__cell01
+Beta-Carotene,"Alkaloids, Terpenoids & Specialty",absent,0.8000,Unknown__SMI_Beta_Carotene_rdkit__5uM,Unknown,CC(C=CC=C(C)C=CC1=C(C)CCCC1(C)C)=CC=CC=C(C)C=CC=C(C)C=CC1=C(C)CCCC1(C)C,5,0,Unknown__SMI_Beta_Carotene_rdkit__5uM__cell00
+Beta-Carotene,"Alkaloids, Terpenoids & Specialty",absent,0.8000,Unknown__SMI_Beta_Carotene_rdkit__5uM,Unknown,CC(C=CC=C(C)C=CC1=C(C)CCCC1(C)C)=CC=CC=C(C)C=CC=C(C)C=CC1=C(C)CCCC1(C)C,5,1,Unknown__SMI_Beta_Carotene_rdkit__5uM__cell01

@@ -1,0 +1,7 @@
+battery,mean_residual,nonzero,n_genes
+RAR_7 under Retinoic acid (named),0.0,0,7
+RAR_7 under Retinoic acid (Unknown),0.0,0,7
+NRF2_12 under Sulforaphane (named),0.0031,4,12
+NRF2_12 under Sulforaphane (Unknown),-0.0103,4,12
+NRF2_inducible_10 under Sulforaphane (Unknown),-0.0104,2,10
+AhR_4 under Quercetin (Unknown),0.0027,1,4

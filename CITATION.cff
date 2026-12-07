@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this audit, its data or its methods, please cite it as below."
+title: "A Structure-Sensitive but Pathway-Blind Virtual Cell: A Pre-Registered Falsification Audit of CellGemma on Dietary Bioactives"
+version: "1.0.0"
+date-released: 2026-12-07
+authors:
+  - family-names: "Le"
+    given-names: "Bryan Quoc"
+    affiliation: "Mendocino Food Consulting LLC"
+repository-code: "https://github.com/bryanquocle/cellgemma-audit"
+url: "https://tools.mendocinofoodconsulting.com/cellgemma/"
+license: MIT
+type: dataset
+keywords:
+  - virtual cell models
+  - CellGemma
+  - Tahoe-100M
+  - model evaluation
+  - pre-registration
+  - transcriptomics
+  - benchmark validity
+  - dietary bioactives
+abstract: >-
+  A pre-registered falsification audit of google/cellgemma-e4b on five dietary
+  bioactives, scored over 572 generations against Tahoe-100M ground truth and 21
+  contrasts from seven independent GEO series. The model follows chemical structure
+  over compound name (mean swap margin +0.641) and reads cell-line context, but emits
+  no canonical pathway response: all seven RAR target genes return a residual of
+  exactly 0.0000 under retinoic acid, an in-training compound whose measured response
+  is large and significant, and the pre-registered NRF2 battery appears 161 times in
+  the down list against 45 up across all 77 sulforaphane generations. A zero-inference
+  constant shipped inside the model's own files (mean_delta_global) scores 0.366
+  against a replicate ceiling of 0.386 and beats the model on 17 of 21 external
+  contrasts. The work also shows that genome-wide correlation cannot distinguish a
+  drug-aware model from a constant, and documents the decoding parameters, the
+  truncation cost measured after the fact, and a full provenance appendix on an
+  amendment that changed a stop rule mid-study.

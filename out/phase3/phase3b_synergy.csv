@@ -1,0 +1,5 @@
+pair,order_r,order_rbo,norm_a,norm_b,norm_combo,norm_add,r_vs_a,r_vs_b,r_vs_add,r_vs_avg,nonadd_delta_norm,unexplained_var_1_minus_r2
+Panobinostat + Trametinib,0.8444,0.5155,2.3131,2.2841,2.3009,3.6434,0.4930,0.7186,0.7635,0.7635,2.4014,0.4170
+Quercetin + Sulforaphane,0.3898,0.2522,1.7532,1.6866,1.3754,2.3769,0.6012,0.4004,0.7275,0.7275,1.6686,0.4707
+Quercetin + EGCG,0.9183,0.5566,1.7532,1.5993,1.7094,3.0942,0.9034,0.8160,0.9336,0.9336,1.6186,0.1283
+Resveratrol + Quercetin,0.4488,0.2963,2.0680,1.7532,1.4645,2.6286,0.6147,0.3706,0.7307,0.7307,1.8516,0.4661

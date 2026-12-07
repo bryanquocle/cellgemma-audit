@@ -1,0 +1,6 @@
+compound,cid,role,max_tanimoto,percentile_vs_tahoe_nn,nearest,scaffold_matches,top5
+Resveratrol,445154,SEEN positive control,1.0,87.5,Resveratrol,Resveratrol,Resveratrol:1.000;Ferulic acid:0.289;Tranilast:0.224;Arbutin:0.220;Hexylresorcinol:0.216
+Retinoic acid,444795,SEEN positive control,1.0,87.5,Retinoic acid,Retinoic acid,Retinoic acid:1.000;Peretinoin:0.340;Bexarotene:0.197;Fumaric acid:0.171;Ferulic acid:0.169
+Quercetin,5280343,UNSEEN test,0.4615,69.2,Rutin (trihydrate),,Rutin (trihydrate):0.462;Baicalin:0.217;Norepinephrine (hydrochloride):0.213;Daidzin:0.200;Carbidopa (monohydrate):0.200
+Sulforaphane,5350,UNSEEN test,0.1458,0.5,Chlorhexidine (diacetate),,Chlorhexidine (diacetate):0.146;Fulvestrant:0.117;Omeprazole (sodium):0.094;DTP3:0.091;Busulfan:0.086
+EGCG,65064,UNSEEN test,0.2826,43.2,Gallic acid,,Gallic acid:0.283;Gallic acid (hydrate):0.283;Tolcapone:0.230;Hesperidin:0.200;Bergenin:0.197

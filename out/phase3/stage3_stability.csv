@@ -1,0 +1,4 @@
+compound,n_draws,mean_genes,mean_rbo_200,mean_jaccard_200,mean_residual_r,verdict
+Resveratrol,20,860.8,0.5840,0.5149,0.8329,PASS
+Quercetin,20,642.5,0.4894,0.5627,0.7613,PASS
+Sulforaphane,20,868.2,0.6235,0.6144,0.8391,PASS

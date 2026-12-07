@@ -1,0 +1,6 @@
+check,prereg,observed,verdict
+scored generations,572,572,MATCH
+max_new_tokens,8192,2048 (all),DEVIATION
+temperature (Stage 2 & 4 headline),0.0,0.7 in 572/572,DEVIATION
+generations truncated at cap,0 expected,262 (45.8%),FLAG
+median genes emitted,n/a,782 of 19720 (4.0%),FLAG
