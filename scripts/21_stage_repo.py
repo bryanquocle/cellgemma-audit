@@ -13,22 +13,28 @@ import shutil
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEST = os.path.join(os.path.dirname(ROOT), "cellgemma-audit-github")
 
+KEEP = {".git"}
+
+
 def _clear(path, tries=5):
-    """OneDrive intermittently holds directory handles; retry before failing."""
+    """Empty the staging dir but NEVER touch .git - the repo lives there.
+
+    OneDrive intermittently holds directory handles, so retry before giving up.
+    """
     import time
-    for i in range(tries):
-        try:
-            shutil.rmtree(path)
-            return
-        except PermissionError:
-            time.sleep(1.5)
-    # Last resort: delete the files but keep the directories.
-    for r, _d, files in os.walk(path):
-        for f in files:
+    for entry in os.listdir(path):
+        if entry in KEEP:
+            continue
+        target = os.path.join(path, entry)
+        for _ in range(tries):
             try:
-                os.remove(os.path.join(r, f))
-            except OSError:
-                pass
+                if os.path.isdir(target):
+                    shutil.rmtree(target)
+                else:
+                    os.remove(target)
+                break
+            except PermissionError:
+                time.sleep(1.5)
 
 
 if os.path.isdir(DEST):
@@ -76,8 +82,12 @@ for r, dirs, files in os.walk(os.path.join(ROOT, "out")):
             # gzip the big DESeq2 tables
             dst = os.path.join(DEST, rel + ".gz")
             os.makedirs(os.path.dirname(dst), exist_ok=True)
-            with open(src, "rb") as fi, gzip.open(dst, "wb", compresslevel=9) as fo:
-                shutil.copyfileobj(fi, fo)
+            # mtime=0 keeps the output byte-identical between runs, so
+            # re-staging does not show every archive as modified in git.
+            with open(src, "rb") as fi, open(dst, "wb") as raw:
+                with gzip.GzipFile(filename="", mode="wb", fileobj=raw,
+                                   compresslevel=9, mtime=0) as fo:
+                    shutil.copyfileobj(fi, fo)
             n_files += 1
             total += os.path.getsize(dst)
         else:

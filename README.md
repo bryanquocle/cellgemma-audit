@@ -6,6 +6,10 @@
 **Total Scored Inference:** `572` GPU generations across `4` sweeps (`220` Pilot + `204` Phase 3/3B + `20` MCF7 + `128` Panel70), benchmarked against Tahoe-100M pseudobulk differential expression and `7` independent GEO RNA-seq series (`21` external contrasts)  
 **Pre-Registration & Audit Logs:** [`PREREGISTRATION.md`](PREREGISTRATION.md) · [`RESULTS.md`](RESULTS.md) · [`SESSION_NOTES.md`](SESSION_NOTES.md) · [`REVIEW_REQUEST.md`](REVIEW_REQUEST.md)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24950229.svg)](https://doi.org/10.5281/zenodo.24950229)
+
+**Archive with the raw data:** [10.5281/zenodo.24950229](https://doi.org/10.5281/zenodo.24950229) (concept DOI, always resolves to the latest version; this release is `10.5281/zenodo.24950230`). The Zenodo deposit contains everything in this repository **plus the 572 raw generations**.
+
 ### Start here
 
 | If you want | Read |

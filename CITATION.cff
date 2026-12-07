@@ -7,6 +7,14 @@ authors:
   - family-names: "Le"
     given-names: "Bryan Quoc"
     affiliation: "Mendocino Food Consulting LLC"
+doi: "10.5281/zenodo.24950229"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24950229"
+    description: "Concept DOI (all versions, resolves to the latest)"
+  - type: doi
+    value: "10.5281/zenodo.24950230"
+    description: "Version 1.0.0"
 repository-code: "https://github.com/bryanquocle/cellgemma-audit"
 url: "https://tools.mendocinofoodconsulting.com/cellgemma/"
 license: MIT
